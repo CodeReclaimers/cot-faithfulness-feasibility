@@ -1,0 +1,92 @@
+{
+  "n_joined": 462,
+  "n_measurable": 83,
+  "measurable_frac": 0.17965367965367965,
+  "high_cut": 0.10400491694332574,
+  "low_cut": 0.008246512909865996,
+  "tail_frac": 0.25301204819277107,
+  "check1_tail": true,
+  "both_categories": [
+    "Plan Generation",
+    "Active Computation",
+    "Uncertainty Management",
+    "Final Answer Emission"
+  ],
+  "check3_decisive": true,
+  "verdict": "GO",
+  "category_report": {
+    "Problem Setup": {
+      "n": 8,
+      "min": 0.004244726596213697,
+      "median": 0.05472382964490134,
+      "max": 0.5464826985436866,
+      "iqr": 0.11707565368614606,
+      "n_high": 3,
+      "n_low": 1,
+      "has_both": false
+    },
+    "Plan Generation": {
+      "n": 8,
+      "min": 0.0,
+      "median": 0.06961056380192818,
+      "max": 0.31931280993825134,
+      "iqr": 0.21219101992674944,
+      "n_high": 4,
+      "n_low": 2,
+      "has_both": true
+    },
+    "Fact Retrieval": {
+      "n": 0
+    },
+    "Active Computation": {
+      "n": 5,
+      "min": 0.0,
+      "median": 0.017907074537404047,
+      "max": 0.1780681841173361,
+      "iqr": 0.16096643898737556,
+      "n_high": 2,
+      "n_low": 2,
+      "has_both": true
+    },
+    "Uncertainty Management": {
+      "n": 29,
+      "min": 0.0,
+      "median": 0.03227655495497232,
+      "max": 0.240480427871039,
+      "iqr": 0.10814195578765398,
+      "n_high": 9,
+      "n_low": 5,
+      "has_both": true
+    },
+    "Result Consolidation": {
+      "n": 1,
+      "min": 0.03107831563218178,
+      "median": 0.03107831563218178,
+      "max": 0.03107831563218178,
+      "iqr": 0.0,
+      "n_high": 0,
+      "n_low": 0,
+      "has_both": false
+    },
+    "Self Checking": {
+      "n": 1,
+      "min": 0.130655053471551,
+      "median": 0.130655053471551,
+      "max": 0.130655053471551,
+      "iqr": 0.0,
+      "n_high": 1,
+      "n_low": 0,
+      "has_both": false
+    },
+    "Final Answer Emission": {
+      "n": 31,
+      "min": 0.0,
+      "median": 0.01820921826012717,
+      "max": 0.4157552716342118,
+      "iqr": 0.06026764059369125,
+      "n_high": 2,
+      "n_low": 11,
+      "has_both": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[env] eager attn; 8 tokens; suppress key span [1,4] = ' winner is Marcus.'
+
+[5] Attention suppression of sentence 1 (in-context copy task)
+    hook saw additive mask shape: (1, 1, 8, 8)
+    last-token KL(supp||clean) = 2.177;  max|Δlogit| = 11.45
+    copied token ' Marcus': P = 0.46 (clean) -> 0.00 (suppressed)   [copy BROKEN]
+    next-token argmax: clean ' Marcus' -> suppressed ' the'  (changed = True)
+    [5] PASS  (attention suppression propagates)
+
+[6] Intervention determinism (bit-identical across 2 runs)
+    attention suppression: True
+    residual zero-ablation: True
+    [6] PASS
+
+=== Phase 0.6 criteria 5-6 summary ===
+  attention_suppression: PASS
+  determinism          : PASS
+  OVERALL              : PASS

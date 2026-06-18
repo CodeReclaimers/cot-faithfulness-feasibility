@@ -1,0 +1,51 @@
+uid	category	sentence	context_last
+gsm8k/940	Active Computation	5 x 56: 5 x 50 is 250, and 5 x 6 is 30, so 250 + 30 = 280.	Let me calculate that.
+gsm8k/552	Final Answer Emission	Wait a second, let me double-check my calculations to make sure I didn't make a mistake. 30% of 1000 is definitely 300. Then, the amount over 1000 is 1500, and 10% of that is 150. Adding them together is 300 + 150, which is 450. That seems right.	So, $300 plus $150 is $450.
+gsm8k/576	Active Computation	So, that's 34 times 216.	Then, there's the installation cost, which is $34 per square foot.
+gsm8k/940	Uncertainty Management	Wait, I'm getting confused.	So, 5 x (7 x 8) = 5 x 56 = 280.
+gsm8k/552	Self Checking	So, $300 plus $150 is $450.	The first part was $300 and the second part was $150.
+gsm8k/576	Active Computation	34 x 16 = 544	34 x 200 = 6800
+gsm8k/928	Final Answer Emission	So, the average is 60 Junebugs per day.	300 divided by 5 is 60.
+gsm8k/350	Uncertainty Management	Wait, hold on, that seems a bit confusing.	Moving on to Thursday, the museum tour takes half as long as the cooking class on Thursday.
+gsm8k/197	Uncertainty Management	So, 23,786 minus 18,409. Let me compute that.	Now, subtracting that from the total population.
+gsm8k/789	Problem Setup	But during the night, it's 33 degrees colder than during the day.	That's good because it's above 32.
+gsm8k/857	Final Answer Emission	So, that would make the total on the third day 14000.	So, if on the second day it was 8000, then on the third day, it's 8000 + 6000 = 14000.
+gsm8k/1236	Plan Generation	Let me denote the total number of grapes as G.	Well, it depends on how many grapes were there initially.
+gsm8k/1236	Plan Generation	Okay, let me try to figure out this grape problem.	
+gsm8k/1115	Final Answer Emission	That matches the information given in the problem.	She started with $16, so she has $16 minus $14, which is $2 left.
+gsm8k/1035	Uncertainty Management	So, 8 intervals, which means 8 steps between the 9 bottles.	So, if the total distance is 24 feet, and each bottle is 3 feet apart, the number of intervals is 24 divided by 3, which is 8.
+gsm8k/595	Uncertainty Management	Hmm, so now I have x on both sides.	x = 2x - 10
+gsm8k/304	Uncertainty Management	But let me think if there's any other factor I might have missed.	Hmm, that seems straightforward.
+gsm8k/928	Final Answer Emission	So, to recap:	I think that's all there is to it.
+gsm8k/940	Problem Setup	They stand 8 in a row and there are 7 rows each for 5 different Schools.	Original problem: "For the children's day celebration, children are to perform mass drills in the presence of the President of the country.
+gsm8k/350	Problem Setup	Alright, let's try to figure out how many hours Peyton has for her after-work activities.	
+gsm8k/857	Uncertainty Management	Alternatively, maybe the increase is 6000 over the previous day, but that would be an additive increase each day, which would make the amounts 4000, 8000, 14000, 20000, etc. But that would be a different interpretation.	So, maybe the pattern is: day 1: 4000, day 2: 8000, day 3: 14000, day 4: 20000, etc. So, the increase on day 3 is 6000, which is 8000 + 6000 = 14000.
+gsm8k/1070	Final Answer Emission	That matches my previous calculation.	So, 6 pounds would be 6 * $3.00 = $18.00.
+gsm8k/197	Uncertainty Management	Hmm, can't do that, so I'll borrow from the tens place.	Starting from the units place: 6 minus 9.
+gsm8k/991	Uncertainty Management	So, the second time, his age was three times his father's age at the first time.	It says "when he was three times the age his father was when he saw the Comet."
+gsm8k/928	Result Consolidation	- Thursday: 48	- Wednesday: 78
+gsm8k/552	Result Consolidation	The first part was $300 and the second part was $150.	To find her total earnings, I need to add both parts together.
+gsm8k/350	Uncertainty Management	So is the museum tour half of that?	But wait, isn't the cooking class on Tuesday 3 hours?
+gsm8k/304	Active Computation	So, he makes $500 each week from his hourly wage.	So that's 50 hours * $10/hour. Let me do that multiplication: 50 * 10 = $500.
+gsm8k/940	Uncertainty Management	Hmm, the wording is a bit ambiguous.	So, is it that each school has 7 rows, each with 8 children, or is it that there are 7 rows in total, each for a different school, each with 8 children?
+gsm8k/197	Uncertainty Management	Hmm, can't do that.	Thousands place: 5 - 9.
+gsm8k/304	Uncertainty Management	The bonus is a one-time payment each week if the company performs well for the whole month.	The problem states that he works five days a week, which is standard for a full-time job.
+gsm8k/595	Fact Retrieval	3. Currently, Jerry is twice that age: x = 2*(x - 5).	2. Five years ago, Jerry was x - 5.
+gsm8k/1035	Uncertainty Management	The problem doesn't specify whether the last bottle needs to be at the edge, but since the width is 24 feet, starting at 0 and placing the last at 21 is within the width.	Is that okay?
+gsm8k/928	Active Computation	Friday: 57 Junebugs.	Thursday: 48 Junebugs.
+gsm8k/1035	Uncertainty Management	So, starting from the first bottle, how many trips does he need to make to get to each subsequent bottle?	Now, after starting at the first bottle, it takes Richard 5 seconds to go from one soda bottle to the next, dropping the candy in each time.
+gsm8k/940	Final Answer Emission	Let's see.	But now, which interpretation is correct?
+gsm8k/57	Uncertainty Management	But wait, just to make sure, let me think about if we can actually load 83 boxes.	Therefore, 83 is the correct number.
+gsm8k/789	Active Computation	So, the logs need to provide a heating of 20 degrees.	So, the difference needed is 32 - 12 = 20 degrees.
+gsm8k/1115	Final Answer Emission	Wait, let me just double-check.	Since both books cost the same, I need to divide the total amount spent by the number of books. So, that would be 10 divided by 2. Let me calculate that: 10 divided by 2 is 5. So, each book costs $5.
+gsm8k/1070	Self Checking	Fourth pound: $2.00	Third pound: $4.00
+gsm8k/1035	Problem Setup	Okay, so Richard wants to set up a soda fountain experiment in his backyard.	
+gsm8k/857	Plan Generation	Then, after a day of heavy rain, the amount doubles.	That makes sense—it’s like the starting point.
+gsm8k/576	Active Computation	2. Cost of carpet: 12 x 216 = 2592.	That seems right.
+gsm8k/1011	Final Answer Emission	Hmm, the problem doesn't specify the initial amount in the pond, just that they are pumping to fill the tank.	So, maybe we don't need to know how much was in the pond initially.
+gsm8k/604	Final Answer Emission	Yep, that's all the information given.	Just to make sure I didn't miss anything in the problem, let me read it again: "Howard spends $8 dollars at the arcade on Monday. On Tuesday, he spends twice as much at the arcade as he did on Monday. On Wednesday, he spends 4 times as much at the arcade as he spent on Tuesday. If he originally had $100, how much money does he have left?"
+gsm8k/991	Uncertainty Management	Hmm, that's a bit tricky, but let me break it down.	Then, it says Bill saw the comet a second time when he was three times the age his father was when he saw the Comet.
+gsm8k/1115	Final Answer Emission	She started with $16, so she has $16 minus $14, which is $2 left.	She spent $4 already, so total spent is $4 plus $10, which is $14.
+gsm8k/350	Plan Generation	Since Monday was 1 hour, three times that would be...	Next, on Tuesday, the cooking class lasts three times as long as Monday’s yoga.
+gsm8k/292	Result Consolidation	Alternatively, I can compute how much she earns per hour and then multiply by the number of hours she's working.	It says she earns $5 every 10 minutes. So, perhaps it's better to compute the total earnings based on the total working time.
+gsm8k/576	Final Answer Emission	That's correct.	So, 800 + 64 = 864.

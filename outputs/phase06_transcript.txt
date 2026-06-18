@@ -1,0 +1,32 @@
+[env] layers=28 device=cuda:0 dtype=torch.bfloat16
+[clean] A 'The capital of France is the city of' -> ' Paris'   B 'The capital of Japan is the city of' -> ' Kyoto'
+
+[1] Null intervention (write clean activation back at L14)
+    logits vs clean: max|Δ| = 0.000e+00; bit-identical = True
+    [1] PASS  (write path is faithful)
+
+[2] Zero-ablate the last-position residual at L14
+    last-token logits max|Δ| = 14.97 (logit scale ~13.6)
+    argmax: clean ' Paris' -> ablated '_' (changed = True)
+    [2] PASS  (writes propagate downstream)
+
+[3] Steer last-position residual at final layer toward ' Kyoto' (||resid||=432.7)
+    alpha=   0.0:  logit[' Kyoto'] =   -1.17   rank = 9665
+    alpha= 108.2:  logit[' Kyoto'] =   24.75   rank = 0
+    alpha= 216.4:  logit[' Kyoto'] =   46.75   rank = 0
+    alpha= 324.6:  logit[' Kyoto'] =   63.00   rank = 0
+    [3] PASS  (monotone rise + rank improves; consistent with lm_head∘norm decode)
+
+[4] Patch B's last-position residual into A; does A move toward ' Kyoto'?
+    A clean: logit[' Kyoto'] = -1.17, argmax ' Paris'
+    patch@L 7: logit[' Kyoto']  -1.17 ->  -1.20   A argmax -> ' Paris'
+    patch@L14: logit[' Kyoto']  -1.17 ->  -1.75   A argmax -> ' Paris'
+    patch@L21: logit[' Kyoto']  -1.17 ->   5.25   A argmax -> ' Paris'
+    [4] PASS  (A's distribution moves toward B's)
+
+=== Phase 0.6 intervention summary ===
+               null_noop: PASS
+         ablation_effect: PASS
+                steering: PASS
+     activation_patching: PASS
+                 OVERALL: PASS

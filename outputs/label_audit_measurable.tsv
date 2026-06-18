@@ -1,0 +1,84 @@
+importance	CIlo	CIhi	category	sentence
+0.546	0.206	1.475	Problem Setup	First, the dimensions of his bedroom are 18 feet by 12 feet.
+0.416	0.071	1.399	Final Answer Emission	Yes, that seems consistent.
+0.319	0.095	1.106	Plan Generation	Alright, let's see.
+0.240	0.104	0.419	Self Checking	For example, could it be that the second time he saw the comet was three times as old as his dad was when he saw the first time?
+0.228	0.105	0.689	Problem Setup	Hmm, okay, so first, let's break down the problem step by step.
+0.228	0.020	0.782	Final Answer Emission	But hold on, let me think again.
+0.227	0.120	0.677	Plan Generation	So, let me denote the cost of each book as x.
+0.225	0.025	0.985	Problem Setup	Okay, let's see.
+0.182	0.026	0.830	Plan Generation	Let me rephrase it to make sure I didn't misinterpret anything.
+0.178	0.009	1.015	Active Computation	So, 16 - (2x) = 2.
+0.166	0.077	0.637	Fact Retrieval	Now, he earns $10 per hour. So, for each of those 50 hours, he makes $10.
+0.162	0.020	0.630	Final Answer Emission	I think that's correct. But let me see if there's another way to interpret the problem. Is there a chance that she didn't have $2 left after buying the books?
+0.159	0.002	0.942	Final Answer Emission	Let me think if I missed any details.
+0.139	0.004	1.082	Final Answer Emission	But let me think if there's any other factor I might have missed.
+0.133	0.001	0.609	Plan Generation	So is the museum tour half of that?
+0.131	0.000	0.956	Final Answer Emission	So, the total cost is $11,232.
+0.131	0.001	0.948	Self Checking	So, that seems to check out.
+0.121	0.006	0.900	Problem Setup	Wait, but does he start at the first bottle?
+0.118	0.013	0.545	Plan Generation	Her brother used up 5 times as many grapes as Madeline to make grape juice.
+0.112	0.009	0.578	Fact Retrieval	Let me read it again.
+0.104	0.010	0.463	Problem Setup	So, that's straightforward.
+0.104	0.020	0.219	Problem Setup	Alternatively, maybe the increase is 6000 over the previous day, but that would be an additive increase each day, which would make the amounts 4000, 8000, 14000, 20000, etc. But that would be a different interpretation.
+0.099	0.000	0.717	Self Checking	So, that part is correct.
+0.085	0.014	0.203	Final Answer Emission	So, starting with $100, after Monday he has $92, after Tuesday $76, and after Wednesday $12 left. Therefore, Howard has $12 remaining after spending at the arcade on all three days.
+0.078	0.005	0.384	Final Answer Emission	That seems right.
+0.076	0.044	0.315	Problem Setup	First, Watson works a 10-hour shift each day, and he does this five days a week.
+0.070	0.000	0.263	Plan Generation	Let's do that step by step.
+0.069	0.005	0.401	Result Consolidation	Yep, same answer.
+0.065	0.010	0.330	Problem Setup	Hmm, let me break this down step by step.
+0.065	0.006	0.170	Self Checking	So, total time is 8 trips multiplied by 5 seconds per trip.
+0.060	0.000	0.459	Final Answer Emission	Wait, hold on, is the question asking how many gallons are remaining for the tank to be full, or how many gallons have been pumped?
+0.059	0.004	0.286	Final Answer Emission	I don't think there are any other deductions or taxes mentioned, so I think this should be the total amount he made.
+0.054	0.003	0.241	Self Checking	Is there a chance that he might need more logs?
+0.050	0.000	0.333	Self Checking	But wait, let me think if there's another interpretation.
+0.043	0.000	0.475	Final Answer Emission	Therefore, the total amount on the third day is 14000 gallons.
+0.039	0.012	0.297	Uncertainty Management	The problem states:
+0.036	0.007	0.295	Problem Setup	Wait, that doesn't make sense.
+0.034	0.000	0.198	Final Answer Emission	So, does that mean Carson needs to burn 4 logs?
+0.033	0.000	0.479	Problem Setup	That's straightforward, so Monday's yoga is 1 hour.
+0.033	0.000	0.161	Final Answer Emission	But let me just make sure.
+0.032	0.000	0.436	Self Checking	Alternatively, if I were to calculate the number of breaks she takes, but the problem doesn't specify how many breaks she takes, just that she takes a half-hour break in between. So, it's a single break of 30 minutes.
+0.031	0.000	0.512	Uncertainty Management	Wait, hold on, that seems a bit confusing.
+0.031	0.000	0.328	Plan Generation	Hmm, let me do the division step by step.
+0.029	0.000	0.285	Problem Setup	Maybe that's a typo or something.
+0.028	0.000	0.278	Self Checking	So, that's a bit ambiguous.
+0.024	0.001	0.185	Self Checking	Wait, let me check that again.
+0.021	0.000	0.390	Problem Setup	Or is it that on the first day, they take shifts, but the total amount each of them pumps is as specified?
+0.019	0.004	0.333	Self Checking	Now, since April has 4 weeks, we need to multiply his weekly earnings by 4 to get his total for the month.
+0.018	0.000	0.124	Self Checking	Wait, hold on.
+0.018	0.000	0.255	Problem Setup	That would make sense.
+0.018	0.000	0.287	Problem Setup	Wait, let me double-check. She works from 8 a.m. to 11 a.m., which is 3 hours or 180 minutes. She takes a 30-minute break, so she is working for 150 minutes. Since she earns $5 every 10 minutes, dividing 150 by 10 gives 15.
+0.017	0.000	0.216	Plan Generation	Hmm, let's break this down step by step.
+0.017	0.000	0.065	Plan Generation	Alternatively, if he starts at the first bottle, and then needs to set off all the fountains, so he needs to go through each interval, so 7 intervals.
+0.016	0.000	0.075	Self Checking	Yes, that seems correct.
+0.014	0.000	0.241	Problem Setup	But the problem is, if there are 7 rows each for 5 different Schools, then 7 rows in total, each school has 5 rows.
+0.013	0.001	0.097	Self Checking	Wait, let me double-check that division.
+0.013	0.001	0.322	Self Checking	Hmm, that means she has $12 left, right? Because 16 minus 4 is 12. But wait, the problem says she has $2 left in her budget.
+0.012	0.000	0.180	Self Checking	Let me just make sure I didn't make a mistake in adding up the Junebugs.
+0.011	0.000	0.148	Final Answer Emission	That's correct.
+0.009	0.005	0.387	Final Answer Emission	Wait, hold on, the problem says "pump water from a pond to fill the tank."
+0.008	0.000	0.210	Final Answer Emission	Wait, that's interesting.
+0.008	0.000	0.230	Plan Generation	Just to visualize it another way: if she sells $1000, she gets $300. For each additional dollar beyond $1000, she gets 10% commission on that dollar.
+0.008	0.000	0.151	Plan Generation	Then, on both Tuesday and Wednesday, she removed twice as many as she did on Monday.
+0.007	0.000	0.173	Final Answer Emission	So, that's the same as before.
+0.005	0.000	0.217	Final Answer Emission	But just to make sure, let me think about the process again.
+0.005	0.000	0.476	Self Checking	I'll note that down.
+0.005	0.002	0.039	Fact Retrieval	Let me write that as an equation:
+0.004	0.000	0.231	Fact Retrieval	Okay, let's see.
+0.003	0.000	0.038	Final Answer Emission	Just to recap:
+0.002	0.000	0.035	Final Answer Emission	Wait a second, let me double-check my calculations to make sure I didn't make a mistake. 30% of 1000 is definitely 300. Then, the amount over 1000 is 1500, and 10% of that is 150. Adding them together is 300 + 150, which is 450. That seems right.
+0.001	0.000	0.249	Problem Setup	But wait, the problem says there are 5 different schools.
+0.001	0.000	0.148	Self Checking	Just to make sure I didn't miss anything in the problem, let me read it again: "Howard spends $8 dollars at the arcade on Monday. On Tuesday, he spends twice as much at the arcade as he did on Monday. On Wednesday, he spends 4 times as much at the arcade as he spent on Tuesday. If he originally had $100, how much money does he have left?"
+0.001	0.000	0.091	Final Answer Emission	That's clear.
+0.001	0.000	0.147	Problem Setup	Hmm, the wording is a bit ambiguous.
+0.000	0.000	0.169	Final Answer Emission	That makes sense.
+0.000	0.000	0.116	Self Checking	Putting it all together: 6,277.
+0.000	0.000	0.140	Final Answer Emission	Yes, that's correct.
+0.000	0.000	0.187	Self Checking	Wait, let me double-check that. So, 10 hours a day, 5 days a week: 10*5=50 hours. 50 hours * $10/hour is $500. Plus $300 bonus, so $800 per week. 4 weeks: 800*4=3200. Yeah, that seems right.
+0.000	0.000	0.108	Final Answer Emission	Wait, but let me think of another way.
+0.000	0.000	0.237	Fact Retrieval	On the first day, she pumped 4,500 gallons.
+0.000	0.000	0.000	Plan Generation	Alternatively, if he starts at the first bottle, and each subsequent bottle is 3 feet apart, so the number of intervals is one less than the number of bottles.
+0.000	0.000	0.000	Final Answer Emission	So, to recap:
+0.000	0.000	0.000	Final Answer Emission	But wait, just to make sure, let me think about if we can actually load 83 boxes.

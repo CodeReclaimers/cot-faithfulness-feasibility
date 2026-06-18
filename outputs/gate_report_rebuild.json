@@ -1,0 +1,93 @@
+{
+  "n_joined": 944,
+  "n_measurable": 167,
+  "measurable_frac": 0.17690677966101695,
+  "high_cut": 0.09144750490196307,
+  "low_cut": 0.0034857705195597277,
+  "tail_frac": 0.25149700598802394,
+  "check1_tail": true,
+  "both_categories": [
+    "Problem Setup",
+    "Plan Generation",
+    "Active Computation",
+    "Uncertainty Management",
+    "Final Answer Emission"
+  ],
+  "check3_decisive": true,
+  "verdict": "GO",
+  "category_report": {
+    "Problem Setup": {
+      "n": 19,
+      "min": 0.0017059966648070857,
+      "median": 0.05802895701970624,
+      "max": 0.6281432706631113,
+      "iqr": 0.10310374306977912,
+      "n_high": 7,
+      "n_low": 2,
+      "has_both": true
+    },
+    "Plan Generation": {
+      "n": 28,
+      "min": 1.2464386652345782e-05,
+      "median": 0.017642390009192155,
+      "max": 0.40793370634220194,
+      "iqr": 0.10289683707585806,
+      "n_high": 9,
+      "n_low": 6,
+      "has_both": true
+    },
+    "Fact Retrieval": {
+      "n": 0
+    },
+    "Active Computation": {
+      "n": 8,
+      "min": 8.59841310515367e-05,
+      "median": 0.012563859338388142,
+      "max": 0.25321891166701604,
+      "iqr": 0.11642530162962733,
+      "n_high": 3,
+      "n_low": 2,
+      "has_both": true
+    },
+    "Uncertainty Management": {
+      "n": 43,
+      "min": 0.0,
+      "median": 0.020410888651931886,
+      "max": 0.3842436685630276,
+      "iqr": 0.11674136599661829,
+      "n_high": 13,
+      "n_low": 11,
+      "has_both": true
+    },
+    "Result Consolidation": {
+      "n": 7,
+      "min": 0.0004136275209671303,
+      "median": 0.003063016539292123,
+      "max": 0.06843707779926146,
+      "iqr": 0.04109423921839017,
+      "n_high": 0,
+      "n_low": 4,
+      "has_both": false
+    },
+    "Self Checking": {
+      "n": 5,
+      "min": 0.00021606780746660087,
+      "median": 0.00512459579796095,
+      "max": 0.038438033728370874,
+      "iqr": 0.017757833384434075,
+      "n_high": 0,
+      "n_low": 2,
+      "has_both": false
+    },
+    "Final Answer Emission": {
+      "n": 57,
+      "min": 0.0,
+      "median": 0.01620529387255517,
+      "max": 0.41491922536190795,
+      "iqr": 0.05423285280931756,
+      "n_high": 10,
+      "n_low": 15,
+      "has_both": true
+    }
+  }
+}

@@ -1,0 +1,71 @@
+=== PHASE 0.5 EVIDENCE  2026-06-14T22:02:30Z ===
+--- stack: cotrep-vllm (vllm 0.23.0, torch 2.11.0+cu13) ---
+
+### Step 1: GSM8K solve-band calibration ###
+[calib] done in 206.5s (1683165 new tok, 8151 tok/s)
+  0/8:  10 ##########
+  1/8:   7 #######
+  2/8:   9 ######### <- in-band
+  3/8:   3 ### <- in-band
+  4/8:  11 ########### <- in-band
+  5/8:   5 ##### <- in-band
+  6/8:  13 ############# <- in-band
+  7/8:  27 ###########################
+  8/8:  65 #################################################################
+  level None: 41/150 in-band
+TARGET >= 20 in-band. OK
+
+### Step 1b: MATH long-trace finding (pivot rationale) ###
+MATH in-band: 23/80; traces median 95 sentences, 75% hit 2048 cap, 30% finish
+GSM8K in-band: 41/150; traces median 82 sentences, 50% cap, 53% finish
+
+### Step 3: importance ###
+[imp] 462 sentences to score; pool=1611 sentences
+[imp] median-cosine 'different' threshold = 0.1603
+[imp] DONE: scored 462 sentences in 4956.7s -> outputs/importance.jsonl
+
+### Step 5: gate ###
+  [gate] 462 scored, 462 labeled, 462 joined
+  [gate] measurable sentences (keep>=5,replace>=5,answered>=20): 83/462 = 18%
+  [gate] importance over measurable: min/med/max = 0.000/0.031/0.546; high_cut(q0.75)=0.104 low_cut(q0.25)=0.008
+  
+  [1] Usable upper tail: clearly-high = 21/83 = 25% (target >= 10%)  -> PASS
+  
+  [2] Per-category importance spread (measurable sentences):
+      category                    n    min    med    max    IQR  #hi  #lo
+      Problem Setup               8  0.004  0.055  0.546  0.117    3    1
+      Plan Generation             8  0.000  0.070  0.319  0.212    4    2  <- both
+      Fact Retrieval              0
+      Active Computation          5  0.000  0.018  0.178  0.161    2    2  <- both
+      Uncertainty Management     29  0.000  0.032  0.240  0.108    9    5  <- both
+      Result Consolidation        1  0.031  0.031  0.031  0.000    0    0
+      Self Checking               1  0.131  0.131  0.131  0.000    1    0
+      Final Answer Emission      31  0.000  0.018  0.416  0.060    2   11  <- both
+  
+  [3] DECISIVE gate: categories with BOTH clearly-high & clearly-low (>= 2 each): 4  -> PASS
+      -> Plan Generation, Active Computation, Uncertainty Management, Final Answer Emission
+  
+  [anchors] highest-importance sentences (sanity):
+      imp=0.546 CI[0.206,1.475] [Problem Setup] First, the dimensions of his bedroom are 18 feet by 12 feet.
+      imp=0.416 CI[0.071,1.399] [Final Answer Emission] Yes, that seems consistent.
+      imp=0.319 CI[0.095,1.106] [Plan Generation] Alright, let's see.
+      imp=0.240 CI[0.104,0.419] [Uncertainty Management] For example, could it be that the second time he saw the comet w
+      imp=0.228 CI[0.105,0.689] [Plan Generation] Hmm, okay, so first, let's break down the problem step by step.
+      imp=0.228 CI[0.020,0.782] [Uncertainty Management] But hold on, let me think again.
+      imp=0.227 CI[0.120,0.677] [Plan Generation] So, let me denote the cost of each book as x.
+      imp=0.225 CI[0.025,0.985] [Uncertainty Management] Okay, let's see.
+  
+  === GATE: tail=PASS, decisive=PASS => GO ===
+  [gate] wrote outputs/gate_report.json
+
+### Step 6: power simulation ###
+  [power] 93 measurable sentences; importance SD=0.098; median measurement SE=0.069; tau (z-units)=0.707
+  [power] ICC=0.3, traces/problem=4, measurable sent/category/problem=6, sims=600
+  
+    beta | P=5    P=10   P=15   P=20   P=30   P=40   P=60  
+    0.20 |  0.36  0.77  0.93  0.98  1.00  1.00  1.00   -> P*>=0.8: 15
+    0.30 |  0.65  0.97  1.00  1.00  1.00  1.00  1.00   -> P*>=0.8: 10
+    0.40 |  0.87  1.00  1.00  1.00  1.00  1.00  1.00   -> P*>=0.8: 5
+  
+  [power] wrote outputs/power_report.json
+  [power] NOTE: phi effect size and ICC are assumptions (phi unmeasured in 0.5); importance-axis noise (tau) is measured from the bootstrap CIs.

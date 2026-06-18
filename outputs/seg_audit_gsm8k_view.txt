@@ -1,0 +1,531 @@
+# gsm8k segmentation boundary view ('$' policy = currency)
+# segmenter commit = 7f98f88  (regenerate after any segmentation change)
+# one segmented sentence per line; inspect for over/under-splits
+
+=== gsm8k/928  trace 4  (57 sentences) ===
+  [  0] Okay, so Rita is picking Junebugs every summer.
+  [  1] She does this from her plants, which I guess means she's doing this regularly.
+  [  2] Let me try to figure out how many Junebugs she removes each day and then find the average.
+  [  3] First, let me list out the days and how many Junebugs she removed each day.
+  [  4] On Monday, she removed 39 Junebugs.
+  [  5] That's straightforward.
+  [  6] Then, on both Tuesday and Wednesday, she removed twice as many Junebugs as she did on Monday.
+  [  7] Hmm, so if she removed 39 on Monday, then on Tuesday and Wednesday, she did 2 times that.
+  [  8] Let me calculate that.
+  [  9] So, 2 multiplied by 39 is...
+  [ 10] let me see, 30 times 2 is 60, and 9 times 2 is 18, so 60 + 18 is 78.
+  [ 11] So, she removed 78 Junebugs on Tuesday and 78 on Wednesday.
+  [ 12] Then, on Thursday, she removed 48 Junebugs.
+  [ 13] Okay, and on Friday, she removed 57.
+  [ 14] So, let me summarize the numbers:
+  [ 15] - Monday: 39 - Tuesday: 78 - Wednesday: 78 - Thursday: 48 - Friday: 57
+  [ 16] Now, to find the average number of Junebugs she removes per day, I need to add up all the Junebugs she removed during the week and then divide by the number of days, which is 5.
+  [ 17] Let me add them up step by step.
+  [ 18] First, Monday: 39
+  [ 19] Then, add Tuesday: 39 + 78.
+  [ 20] Let me do that.
+  [ 21] 39 + 70 is 109, and then +8 is 117.
+  [ 22] So, after Tuesday, total is 117.
+  [ 23] Then, add Wednesday: 117 + 78.
+  [ 24] Let's see, 117 + 70 is 187, and then +8 is 195.
+  [ 25] So, after Wednesday, total is 195.
+  [ 26] Next, Thursday: 195 + 48.
+  [ 27] Hmm, 195 + 40 is 235, and then +8 is 243.
+  [ 28] So, after Thursday, total is 243.
+  [ 29] Finally, Friday: 243 + 57.
+  [ 30] Let me add 243 + 50 first, which is 293, and then +7 is 300.
+  [ 31] So, the total number of Junebugs removed in the week is 300.
+  [ 32] Now, to find the average per day, I take the total, 300, and divide by the number of days, which is 5.
+  [ 33] So, 300 divided by 5.
+  [ 34] Let me compute that.
+  [ 35] 5 times 60 is 300, so 300 divided by 5 is 60.
+  [ 36] Therefore, the average number of Junebugs Rita removes per day is 60.
+  [ 37] Wait, let me just double-check my addition to make sure I didn't make a mistake somewhere.
+  [ 38] Sometimes when adding numbers, it's easy to slip up.
+  [ 39] Starting from Monday: 39.
+  [ 40] Tuesday: 39 + 78.
+  [ 41] Let's add 39 and 78.
+  [ 42] 39 + 70 is 109, plus 8 is 117.
+  [ 43] That's correct.
+  [ 44] Wednesday: 117 + 78.
+  [ 45] 117 + 70 is 187, plus 8 is 195.
+  [ 46] Correct.
+  [ 47] Thursday: 195 + 48.
+  [ 48] 195 + 40 is 235, plus 8 is 243.
+  [ 49] Correct.
+  [ 50] Friday: 243 + 57.
+  [ 51] 243 + 50 is 293, plus 7 is 300.
+  [ 52] Perfect, that adds up.
+  [ 53] Divide by 5: 300 ÷ 5 is 60.
+  [ 54] Yep, that's right.
+  [ 55] So, the average is 60 Junebugs per day.
+  [ 56] **Final Answer** The average number of Junebugs Rita removes per day is \boxed{60}.
+
+=== gsm8k/736  trace 3  (56 sentences) ===
+  [  0] Okay, let me try to figure out this problem step by step.
+  [  1] So, Boris has 100 apples, right?
+  [  2] And Beck has 23 fewer apples than Boris.
+  [  3] Hmm, so if Boris has 100, then Beck must have 100 minus 23.
+  [  4] Let me write that down:
+  [  5] Boris's apples = 100
+  [  6] Beck's apples = Boris's apples - 23 = 100 - 23
+  [  7] Wait, 100 minus 23 is...
+  [  8] 77?
+  [  9] Yeah, because 100 minus 20 is 80, and then minus 3 more is 77.
+  [ 10] So, Beck has 77 apples.
+  [ 11] Now, the problem says Boris gives Beck 10 apples.
+  [ 12] So, I need to figure out how many apples each of them has after this exchange.
+  [ 13] Let me think.
+  [ 14] If Boris gives 10 apples to Beck, then Boris's new number of apples is 100 minus 10.
+  [ 15] And Beck's new number is 77 plus 10.
+  [ 16] Let me write that:
+  [ 17] Boris after giving apples: 100 - 10 = 90
+  [ 18] Beck after receiving apples: 77 + 10 = 87
+  [ 19] So, now Boris has 90 apples, and Beck has 87 apples.
+  [ 20] The question is asking how many fewer apples does Beck have than Boris now.
+  [ 21] So, I need to find the difference between Boris's apples and Beck's apples after the transfer.
+  [ 22] Difference = Boris's apples - Beck's apples = 90 - 87
+  [ 23] Calculating that, 90 minus 87 is 3.
+  [ 24] So, Beck now has 3 fewer apples than Boris.
+  [ 25] Wait, let me just make sure I didn't make a mistake.
+  [ 26] Boris started with 100, gave away 10, so he has 90.
+  [ 27] Beck started with 77, received 10, so he has 87.
+  [ 28] 90 minus 87 is indeed 3.
+  [ 29] Yeah, that seems right.
+  [ 30] I guess another way to think about it is, before the transfer, the difference was 23 apples because Beck had 23 fewer.
+  [ 31] After Boris gives Beck 10 apples, the difference changes.
+  [ 32] Let me see, if Boris gives 10 apples to Beck, he's reducing the gap by 10, but Beck is increasing his own count by 10.
+  [ 33] So, the net effect on the difference is that it decreases by 10 and then increases by 10.
+  [ 34] Wait, that doesn't make sense.
+  [ 35] Maybe I should think about it differently.
+  [ 36] Wait, the initial difference was 23.
+  [ 37] After transferring 10 apples, the difference between Boris and Beck would be 23 - 10 + 10.
+  [ 38] No, that doesn't make sense either.
+  [ 39] Wait, perhaps I should model it with variables.
+  [ 40] Let me denote Boris's apples as B and Beck's apples as C.
+  [ 41] Initially, B = 100, C = B - 23 = 77.
+  [ 42] After Boris gives 10 apples to Beck, B becomes B - 10 = 90, and C becomes C + 10 = 87.
+  [ 43] So, the difference is B - C = 90 - 87 = 3.
+  [ 44] Yes, so it's consistent.
+  [ 45] So, the answer is 3.
+  [ 46] So, Beck now has 3 fewer apples than Boris.
+  [ 47] Alternatively, another way to think about it is, how many apples do they have after the transfer:
+  [ 48] Boris: 100 - 10 = 90
+  [ 49] Beck: 77 + 10 = 87
+  [ 50] Difference: 90 - 87 = 3
+  [ 51] So, that's 3 fewer apples.
+  [ 52] I think that's solid.
+  [ 53] I don't see any mistakes in my calculations.
+  [ 54] So, the answer is 3.
+  [ 55] **Final Answer** The number of fewer apples Beck has than Boris now is \boxed{3}.
+
+=== gsm8k/576  trace 0  (111 sentences) ===
+  [  0] Alright, let's figure out how much it's going to cost Michael to replace his carpet.
+  [  1] Hmm, okay, so the bedroom is 18 feet by 12 feet.
+  [  2] First, I need to find the area of the bedroom because the costs for carpet and padding and installation depend on the square footage.
+  [  3] So, to find the area, I can multiply the length by the width.
+  [  4] That should be 18 feet multiplied by 12 feet.
+  [  5] Let me write that down: 18 * 12.
+  [  6] Hmm, 18 times 10 is 180, and 18 times 2 is 36, so adding those together gives me 216 square feet.
+  [  7] Okay, so the area is 216 square feet.
+  [  8] Now, the new carpet costs $12 per square foot, but there's also a $2 per square foot for padding underneath.
+  [  9] So, the total cost per square foot for both the carpet and the padding would be 12 + 2, which is $14 per square foot.
+  [ 10] Got that.
+  [ 11] Next, the contractor charges $4 per square foot to remove the old carpet.
+  [ 12] So, the total cost for removing the old carpet would be 4 * 216.
+  [ 13] Let me calculate that: 4 * 200 is 800, and 4 * 16 is 64, so adding those together gives 864 dollars for removal.
+  [ 14] Okay, so the removal cost is $864.
+  [ 15] Then, the contractor charges $34 per square foot to install the new carpet.
+  [ 16] So, the installation cost would be 34 * 216.
+  [ 17] Hmm, that seems like a bigger number.
+  [ 18] Let me figure that out.
+  [ 19] Maybe I can break it down.
+  [ 20] 30 * 200 is 6000, 30 * 16 is 480, 4 * 200 is 800, and 4 * 16 is 64.
+  [ 21] Wait, that might be too detailed.
+  [ 22] Maybe I should do it step by step.
+  [ 23] Alternatively, 34 * 200 is 6800, and 34 * 16 is 544.
+  [ 24] So, adding those together, 6800 + 544 is 7344.
+  [ 25] So, the installation cost is $7344.
+  [ 26] Now, to find the total cost, I need to add the removal cost and the installation cost.
+  [ 27] So, $864 + $7344.
+  [ 28] Let me add those: 800 + 7000 is 7800, and 64 + 344 is 408.
+  [ 29] So, 7800 + 408 is 8208.
+  [ 30] Therefore, the total cost is $8208.
+  [ 31] Wait, let me double-check my calculations because that seems a bit high.
+  [ 32] Let me go through each step again.
+  [ 33] First, the area: 18 * 12.
+  [ 34] 18 * 10 is 180, 18 * 2 is 36, so 180 + 36 is 216.
+  [ 35] That seems right.
+  [ 36] Carpet and padding per square foot: 12 + 2 is 14.
+  [ 37] That's correct.
+  [ 38] Removal cost: 4 * 216.
+  [ 39] Let me compute 4 * 200 = 800, 4 * 16 = 64, so 800 + 64 is 864.
+  [ 40] That's right.
+  [ 41] Installation cost: 34 * 216.
+  [ 42] Let me compute 34 * 200 = 6800, 34 * 16 = 544, so 6800 + 544 = 7344.
+  [ 43] That seems correct.
+  [ 44] Total cost: 864 + 7344.
+  [ 45] Let me add that again.
+  [ 46] 800 + 7000 is 7800, 64 + 344 is 408, so 7800 + 408 is 8208.
+  [ 47] Hmm, so that's $8,208.
+  [ 48] Wait a second, that seems like a lot for a bedroom.
+  [ 49] Maybe I made a mistake in the multiplication somewhere.
+  [ 50] Let me try multiplying 34 by 216 another way.
+  [ 51] 216 * 34.
+  [ 52] Let's do it step by step.
+  [ 53] First, 216 * 30 is 6,480.
+  [ 54] Then, 216 * 4 is 864.
+  [ 55] Adding those together: 6,480 + 864.
+  [ 56] 6,480 + 800 is 7,280, then plus 64 is 7,344.
+  [ 57] That's the same as before, so installation is definitely $7,344.
+  [ 58] Removal cost was $864.
+  [ 59] So, 864 + 7,344.
+  [ 60] Let's add them:
+  [ 61] 7,344 + 864.
+  [ 62] 7,344 + 800 is 8,144.
+  [ 63] Then, 8,144 + 64 is 8,208.
+  [ 64] Hmm, same result.
+  [ 65] Wait, maybe the contractor's rates are per square foot, but maybe there's a mistake in the area calculation.
+  [ 66] Let me check the area again.
+  [ 67] 18 feet by 12 feet.
+  [ 68] 18 * 12 is 216 square feet.
+  [ 69] That's correct.
+  [ 70] Is the padding $2 per square foot?
+  [ 71] So, 216 * 2 is 432.
+  [ 72] So, padding is $432.
+  [ 73] Then, the total carpet and padding is 216 * 14, which is 216 * 10 is 2,160, 216 * 4 is 864, so 2,160 + 864 is 3,024.
+  [ 74] So, that's the carpet and padding cost.
+  [ 75] Then, the removal cost is $4 per square foot, so 216 * 4 is 864, which we already have.
+  [ 76] So, total cost is 3,024 + 864, which is 3,888.
+  [ 77] Wait, that's not matching the previous total.
+  [ 78] Hmmm, now I'm confused.
+  [ 79] Wait, no, I think I made a mistake in my previous calculation.
+  [ 80] Let me see.
+  [ 81] I initially said total cost is 864 + 7,344, which is 8,208.
+  [ 82] But if the installation is 34 per square foot, then it's 216 * 34, which is 7,344.
+  [ 83] Then, removal is 216 * 4, which is 864.
+  [ 84] So, 7,344 + 864 is 8,208.
+  [ 85] So, that seems correct.
+  [ 86] But when I broke down the installation cost as 30 * 216 = 6,480 and 4 * 216 = 864, that's 6,480 + 864 = 7,344.
+  [ 87] So, that's correct.
+  [ 88] Wait, maybe my total cost is correct, but I was confused earlier because when I thought of 216 * 14 as 3,024, that was incorrect because 216 * 14 is 3,024, but that's separate from the removal cost.
+  [ 89] So, the total cost is the sum of removal and installation.
+  [ 90] So, 864 + 7,344 is indeed 8,208.
+  [ 91] Therefore, the total cost is $8,208.
+  [ 92] But just to make sure, maybe I should calculate the total cost in another way.
+  [ 93] Alternatively, the contractor is removing the old carpet, which costs $4 per square foot.
+  [ 94] Then, they're installing the new carpet, which costs $34 per square foot, and adding the padding, which is $2 per square foot.
+  [ 95] So, per square foot, the total cost is 4 + 34 + 2 = $40 per square foot.
+  [ 96] Therefore, total cost is 216 * 40.
+  [ 97] Let me calculate that.
+  [ 98] 216 * 40: 200 * 40 = 8,000, and 16 * 40 = 640.
+  [ 99] So, adding those together is 8,000 + 640 = 8,640.
+  [100] Wait, that's different from the previous total.
+  [101] Wait, so now I'm getting $8,640 versus $8,208.
+  [102] Wait, that can't be.
+  [103] There must be a mistake here.
+  [104] Wait, no, 216 * 40: 200 * 40 is 8,000, 16 * 40 is 640, so 8,000 + 640 is 8,640.
+  [105] But earlier, I had 864 + 7,344 = 8,208.
+  [106] That's a big difference.
+  [107] So, which one is correct?
+  [108] Hmm.
+  [109] Wait, perhaps I made a mistake in how I broke down the installation cost.
+  [110] Wait, the contractor is removing the old carpet at $4 per square foot,
+
+=== gsm8k/197  trace 2  (117 sentences) ===
+  [  0] Alright, so I have this problem here about the city of Soda.
+  [  1] Let me see, they have exactly 23,786 inhabitants.
+  [  2] That means the total number of people in Soda is 23,786.
+  [  3] Now, out of these, 8,417 are men and 9,092 are women.
+  [  4] The rest of the population is made up of children.
+  [  5] So, the question is asking how many kids are there in Soda.
+  [  6] Okay, let me break this down.
+  [  7] If I have the total population and the number of men and women, I can find the number of children by subtracting the number of men and women from the total population.
+  [  8] That makes sense because the total population is just the sum of men, women, and children.
+  [  9] So, if I subtract the men and women from the total, the remaining should be the number of children.
+  [ 10] Let me write this out as a formula to make it clearer.
+  [ 11] The total population is 23,786, and the number of men is 8,417 while the number of women is 9,092.
+  [ 12] So, the number of children should be total population minus men minus women.
+  [ 13] Mathematically, that would be:
+  [ 14] Number of children = Total population - Number of men - Number of women
+  [ 15] Plugging in the numbers:
+  [ 16] Number of children = 23,786 - 8,417 - 9,092
+  [ 17] Hmm, okay.
+  [ 18] Let me do this step by step to avoid mistakes.
+  [ 19] First, I'll subtract the number of men from the total population.
+  [ 20] So, 23,786 minus 8,417.
+  [ 21] Let me calculate that.
+  [ 22] 23,786 minus 8,000 is 15,786.
+  [ 23] Then, subtracting another 417 gives me 15,786 - 417.
+  [ 24] Let me subtract 400 first from 15,786, which gives me 15,386.
+  [ 25] Then subtract 17 more, which would be 15,369.
+  [ 26] So, 23,786 minus 8,417 is 15,369.
+  [ 27] Alright, now I need to subtract the number of women from this result.
+  [ 28] So, 15,369 minus 9,092.
+  [ 29] Hmm, that might be a bit tricky because 9,092 is larger than 15,369.
+  [ 30] Wait, no, actually, 9,092 is less than 15,369.
+  [ 31] Let me double-check.
+  [ 32] Wait, actually, 15,369 minus 9,092.
+  [ 33] Let me break it down.
+  [ 34] 15,369 minus 9,000 is 6,369.
+  [ 35] Then, subtracting another 92 gives me 6,369 - 92.
+  [ 36] Hmm, 6,369 minus 90 is 6,279, and then minus 2 more is 6,277.
+  [ 37] So, 15,369 minus 9,092 equals 6,277.
+  [ 38] Wait, hold on a second, that doesn't seem right.
+  [ 39] Let me check my subtraction again because 15,369 minus 9,092 should be a positive number, but I might have made a mistake in my subtraction.
+  [ 40] Let me write it vertically to make it clearer:
+  [ 41] ``` 15,369 - 9,092 ```
+  [ 42] Starting from the rightmost digit:
+  [ 43] 9 (ones place) minus 2 (ones place) is 7.
+  [ 44] 6 (tens place) minus 9 (tens place).
+  [ 45] Hmm, can't do that, so I need to borrow from the hundreds place.
+  [ 46] So, the 6 in the tens place becomes 16, and the hundreds place (which is 3) becomes 2.
+  [ 47] Then, 16 minus 9 is 7.
+  [ 48] Moving to the hundreds place: 2 minus 0 is 2.
+  [ 49] Next, the thousands place: 5 minus 9.
+  [ 50] Hmm, can't do that, so I need to borrow from the ten-thousands place.
+  [ 51] The 5 becomes 4, and the ten-thousands place (which is 1) becomes 0.
+  [ 52] Then, 14 minus 9 is 5.
+  [ 53] Finally, the ten-thousands place: 0 minus 9.
+  [ 54] Hmm, that's not possible, so I need to borrow from the next higher place.
+  [ 55] But since there's nothing higher, it's just negative.
+  [ 56] Wait, this can't be right because the original number is less than the subtrahend.
+  [ 57] Wait, hold on, maybe I messed up the order.
+  [ 58] Let me try subtracting 9,092 from 15,369.
+  [ 59] Wait, 15,369 is less than 9,092?
+  [ 60] No, 15,369 is greater than 9,092.
+  [ 61] Let me think again.
+  [ 62] Wait, 9,092 is 9 thousand and 92, and 15,369 is 15 thousand and 369.
+  [ 63] So, yes, 15,369 minus 9,092 should be positive.
+  [ 64] Let me do it step by step:
+  [ 65] Starting from the right:
+  [ 66] 9 - 2 = 7
+  [ 67] 6 - 9: Can't do that, so borrow 1 from the next digit.
+  [ 68] The 6 becomes 16, and the next digit (3) becomes 2.
+  [ 69] 16 - 9 = 7
+  [ 70] 2 - 0 = 2
+  [ 71] 5 - 9: Can't do that, so borrow 1 from the next digit.
+  [ 72] The 5 becomes 15, and the next digit (1) becomes 0.
+  [ 73] 15 - 9 = 6
+  [ 74] 0 - 9: Can't do that, so borrow 1 from the next higher place, but there's nothing higher.
+  [ 75] So, it's like 0 - 9, which would result in -9, but since we borrowed, it's actually 10 - 9 = 1, but we have to adjust the next higher digit.
+  [ 76] Wait, this is getting confusing.
+  [ 77] Maybe I should use another method, like adding up.
+  [ 78] Let's see:
+  [ 79] If 15,369 minus 9,092 equals X, then X + 9,092 = 15,369.
+  [ 80] So, let me think, 9,092 plus what equals 15,369?
+  [ 81] Let's break it down:
+  [ 82] 9,000 + 92 = 9,092
+  [ 83] So, 9,000 + 92 + X = 15,369
+  [ 84] So, X = 15,369 - 9,000 - 92
+  [ 85] Which is X = 6,369 - 92
+  [ 86] Which is 6,277.
+  [ 87] So, that's 6,277.
+  [ 88] Wait, okay, so 9,092 plus 6,277 is 15,369.
+  [ 89] Let me check: 9,000 + 6,000 is 15,000.
+  [ 90] Then, 92 + 277 is 369.
+  [ 91] So, 15,000 + 369 is 15,369.
+  [ 92] Perfect.
+  [ 93] So, 15,369 minus 9,092 is 6,277.
+  [ 94] So, going back, the number of children is 6,277.
+  [ 95] Wait, so 23,786 - 8,417 = 15,369
+  [ 96] 15,369 - 9,092 = 6,277
+  [ 97] So, the number of children is 6,277.
+  [ 98] Hmm, let me just verify that.
+  [ 99] So, total population: 23,786
+  [100] Number of men: 8,417
+  [101] Number of women: 9,092
+  [102] Number of children: 23,786 - 8,417 - 9,092
+  [103] Calculating that:
+  [104] 8,417 + 9,092 = Let's add 8,417 + 9,000 = 17,417, then add 92 more: 17,509.
+  [105] So, 23,786 - 17,509 = 6,277.
+  [106] Yes, that's the same result as before.
+  [107] So, 6,277 children.
+  [108] So, I think that's the answer.
+  [109] But let me just make sure I didn't make any mistakes in the calculations.
+  [110] So, 8,417 + 9,092 is 17,509.
+  [111] 23,786 minus 17,509.
+  [112] Let's subtract 17,500 from 23,786, which is 6,286.
+  [113] Then subtract 9 more, which is 6,277.
+  [114] Yep, that's correct.
+  [115] So, the number of children in Soda is 6,277.
+  [116] **Final Answer** The number of kids in Soda is \boxed{6277}.
+
+=== gsm8k/304  trace 4  (74 sentences) ===
+  [  0] Okay, so I need to figure out how much money Watson made in April.
+  [  1] Let me break this down step by step.
+  [  2] First, let's see what information I have.
+  [  3] Watson works a 10-hour shift each day, five days a week.
+  [  4] Hmm, so that means he works 10 hours multiplied by 5 days.
+  [  5] Let me calculate that.
+  [  6] 10 hours/day * 5 days = 50 hours per week.
+  [  7] Okay, so he works 50 hours each week.
+  [  8] He earns $10 per hour.
+  [  9] So, to find out his weekly earnings from the hourly wage, I can multiply his hours per week by his hourly rate.
+  [ 10] That would be 50 hours * $10/hour.
+  [ 11] Let me do that math.
+  [ 12] 50 * 10 is 500.
+  [ 13] So, he makes $500 each week from his hourly wage.
+  [ 14] Additionally, he gets a $300 bonus each week if the company performs well.
+  [ 15] And the problem says the company performed very well for the whole month of April.
+  [ 16] So, I guess that means he gets the bonus every week, not just once.
+  [ 17] But wait, does April have 5 or 4 weeks?
+  [ 18] Hmm, I think April usually has 30 days, which is 4 weeks and 2 days.
+  [ 19] But since the bonus is given each week, maybe it's still four times?
+  [ 20] Let me confirm that.
+  [ 21] April has 30 days, which is 4 weeks and 2 days.
+  [ 22] So, depending on how the weeks are counted, but since he gets the bonus each week, he would get the bonus 4 times in April.
+  [ 23] So, 4 bonuses of $300 each.
+  [ 24] So, let's compute the total bonus: 4 * $300.
+  [ 25] 4 * 300 is 1200.
+  [ 26] So, the bonus adds up to $1200.
+  [ 27] Now, adding that to his weekly earnings.
+  [ 28] So, his total earnings would be his hourly wage earnings plus the bonus.
+  [ 29] That is, $500 * 4 weeks + $1200.
+  [ 30] Wait, hold on, is it 4 weeks or 5 weeks?
+  [ 31] Let me think again.
+  [ 32] Wait, the question says he works five days a week, and he works 10 hours each day.
+  [ 33] So, that's 50 hours a week.
+  [ 34] April has 30 days, which is 4 weeks and 2 days.
+  [ 35] So, in those 4 weeks, he gets the bonus 4 times, right?
+  [ 36] Because each week, he works 50 hours and gets the bonus.
+  [ 37] So, the bonus is given for each week he works, not each day.
+  [ 38] So, since April has 4 weeks, he gets the bonus 4 times.
+  [ 39] Therefore, total bonus is 4 * $300 = $1200.
+  [ 40] And his earnings from the hourly wage would be his hourly rate times his total hours in April.
+  [ 41] But wait, he works 50 hours per week, so over 4 weeks, that's 50 * 4 = 200 hours.
+  [ 42] So, his total earnings from the hourly wage would be 200 hours * $10/hour.
+  [ 43] 200 * 10 is 2000.
+  [ 44] So, $2000 from hourly wage.
+  [ 45] Then, add the bonus: $2000 + $1200 = $3200.
+  [ 46] Wait, is that it?
+  [ 47] That seems straightforward, but let me double-check.
+  [ 48] Let me recast the problem.
+  [ 49] He works 10 hours/day * 5 days/week = 50 hours/week.
+  [ 50] He gets $10/hour, so 50 * 10 = $500/week.
+  [ 51] He works 4 weeks in April, so 4 * 500 = $2000.
+  [ 52] Plus the bonus: $300/week * 4 weeks = $1200.
+  [ 53] Total = $2000 + $1200 = $3200.
+  [ 54] Yeah, that seems correct.
+  [ 55] Alternatively, another way to think about it is his total earnings in April would be his hourly earnings plus the bonus.
+  [ 56] His hourly earnings are 50 hours/week * 10 * 4 weeks = $2000.
+  [ 57] The bonus is 300 * 4 = $1200.
+  [ 58] So, 2000 + 1200 = 3200.
+  [ 59] So, I think $3200 is the correct amount.
+  [ 60] But wait, hold on.
+  [ 61] Let me consider whether the bonus is only given once a week or each day.
+  [ 62] The problem says he gets a $300 bonus each week if the company performs very well.
+  [ 63] So, it's a weekly bonus.
+  [ 64] So, in April, which has 30 days, he would have 4 weeks and 2 days.
+  [ 65] So, the bonus is given each week, so 4 times.
+  [ 66] So, 4 * 300 is 1200.
+  [ 67] So, that part is correct.
+  [ 68] Alternatively, if the bonus was given once a day, then he would get 300 * 30 days, but that doesn't make sense because it's a weekly bonus, not a daily bonus.
+  [ 69] Therefore, the calculation is correct: 4 weeks * 300 = 1200.
+  [ 70] Total earnings: 2000 + 1200 = 3200.
+  [ 71] So, I think that's the answer.
+  [ 72] Watson made $3200 in April.
+  [ 73] **Final Answer** Watson made a total of \boxed{3200} dollars in April.
+
+=== gsm8k/272  trace 5  (101 sentences) ===
+  [  0] Okay, so I need to figure out how much change the cashier gives back after the mother buys some items.
+  [  1] Let me start by understanding the problem step by step.
+  [  2] First, the mother buys three items: cocoa, laundry, and pasta.
+  [  3] The prices are $4.20 for cocoa, $9.45 for laundry, and $1.35 for pasta.
+  [  4] She pays with $20.
+  [  5] I need to calculate the total amount she spent and then subtract that from $20 to find out how much change she should get.
+  [  6] Hmm, let me write that down:
+  [  7] Total cost = cocoa + Laundry + Pasta Total cost = $4.20 + $9.45 + $1.35
+  [  8] Now, I need to add these amounts together.
+  [  9] Let me add the monetary values one by one.
+  [ 10] First, let's add $4.20 and $9.45.
+  [ 11] To add these, I can align the decimal points:
+  [ 12] ``` 4.20 + 9.45 ------- ```
+  [ 13] Starting from the rightmost digits: 0 + 5 is 5.
+  [ 14] Then, 2 + 4 is 6.
+  [ 15] Next, 4 + 9 is 13, so I write down 3 and carry over 1.
+  [ 16] Finally, 4 + 9 is 13, plus the carried over 1 is 14.
+  [ 17] So, adding them together gives:
+  [ 18] 4.20 + 9.45 = $13.65
+  [ 19] Okay, that seems right.
+  [ 20] Now, I need to add the pasta, which is $1.35, to this total.
+  [ 21] So, adding $13.65 and $1.35:
+  [ 22] ``` 13.65 + 1.35 ------- ```
+  [ 23] Adding the cents first: 55 cents.
+  [ 24] Then, the dollars: 13 + 1 is 14.
+  [ 25] So, that gives us $15.00.
+  [ 26] Wait, let me verify that.
+  [ 27] 13.65 + 1.35.
+  [ 28] The cents are 65 + 35 = 100 cents, which is $1.00, so that adds $1.00 to the dollars.
+  [ 29] Then, 13 + 1 = 14.
+  [ 30] So, total is $14 + $1 = $15.00.
+  [ 31] That seems correct.
+  [ 32] So, the total amount the mother spent is $15.00.
+  [ 33] She paid with $20, so the change she should get back is $20 - $15.00.
+  [ 34] Let me subtract: $20.00 - $15.00 = $5.00.
+  [ 35] Wait, that seems straightforward.
+  [ 36] But let me double-check my addition to make sure I didn't make a mistake.
+  [ 37] Cocoa: $4.20 Laundry: $9.45 Pasta: $1.35
+  [ 38] Adding cocoa and Laundry first: 4.20 + 9.45.
+  [ 39] Let me add 4.20 + 9.45.
+  [ 40] 4 + 9 = 13 .20 + .45 = .65 So, 13 + .65 = 13.65.
+  [ 41] That's correct.
+  [ 42] Then, adding pasta: 13.65 + 1.35.
+  [ 43] 13 + 1 = 14 .65 + .35 = 1.00 So, 14 + 1 = 15.00.
+  [ 44] Yep, that's correct.
+  [ 45] Therefore, the total is $15.00, and she paid with $20.
+  [ 46] So, change is $5.00.
+  [ 47] Wait, is there another way to calculate this?
+  [ 48] Maybe adding all three items at once.
+  [ 49] Let me try adding them all together:
+  [ 50] $4.20 + $9.45 + $1.35.
+  [ 51] Let me add 4.20 and 9.45 first, which is 13.65, as before.
+  [ 52] Then, adding 1.35 to 13.65: 13.65 + 1.35.
+  [ 53] As before, 13.65 + 1.35: 13 + 1 = 14, 0.65 + 0.35 = 1.00, so total is 15.00.
+  [ 54] Same result.
+  [ 55] So, the total is $15.00.
+  [ 56] She paid $20.00, so $20 - $15 = $5.00.
+  [ 57] Therefore, the cashier gives her $5.00 back as change.
+  [ 58] Wait, let me make sure about the arithmetic.
+  [ 59] Sometimes, adding decimals can be tricky.
+  [ 60] Another way: line them up vertically:
+  [ 61] 4.20 +9.45 +1.35 ------- ?
+  [ 62] Adding the cents: 0 + 5 + 5 = 10.
+  [ 63] So, write down 0 and carry over 1.
+  [ 64] Dollars: 2 + 4 + 1 = 7, plus the carried over 1 is 8.
+  [ 65] So, tenths place is 8.
+  [ 66] Wait, hold on, actually, no, the decimal places: the cents are in the hundredths, right?
+  [ 67] Wait, maybe I confused the places.
+  [ 68] Wait, no, let me write it properly.
+  [ 69] Aligning the decimals:
+  [ 70] ``` 4.20 9.45 +1.35 ------- ```
+  [ 71] Starting from the hundredths place:
+  [ 72] 0 + 5 + 5 = 10.
+  [ 73] So, write down 0, carry over 1.
+  [ 74] Next, the tenths place: 2 + 4 + 3 = 9, plus the carried over 1 is 10.
+  [ 75] So, write down 0, carry over 1.
+  [ 76] Next, the units place: 4 + 9 + 1 = 14, plus the carried over 1 is 15.
+  [ 77] So, write down 5, carry over 1.
+  [ 78] Since there are no more numbers, write down the carried over 1.
+  [ 79] So, the total is 15.00.
+  [ 80] Wait, that's correct.
+  [ 81] So, yes, the total is $15.00.
+  [ 82] Therefore, change is $20 - $15 = $5.
+  [ 83] Wait, just to make sure, let's do it another way.
+  [ 84] $20.00 - $15.00 ------- $5.00
+  [ 85] Yep, that's right.
+  [ 86] Alternatively, $20.00 minus $10.00 is $10.00, and then minus another $5.00 is $5.00.
+  [ 87] So, that also gives $5.00.
+  [ 88] So, the cashier gives back $5.00.
+  [ 89] I think that's solid.
+  [ 90] Let me just recap:
+  [ 91] Cocoa: $4.20
+  [ 92] Laundry: $9.45
+  [ 93] Pasta: $1.35
+  [ 94] Total: 4.20 + 9.45 = 13.65; 13.65 + 1.35 = 15.00
+  [ 95] Change: 20 - 15 = 5.
+  [ 96] So, the change is $5.00.
+  [ 97] No, I don't think I made any mistakes here.
+  [ 98] The addition checks out, and the subtraction is straightforward.
+  [ 99] Therefore, the cashier gives back $5.00.
+  [100] **Final Answer** The cashier gives back \boxed{5} dollars in change.

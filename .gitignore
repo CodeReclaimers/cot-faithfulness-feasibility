@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large captured activations (Phase 1+; not produced in this preliminary work).
+*.npy
+*.npz
+*.safetensors
+
+# Run logs and large/pilot artifacts deliberately kept out of this snapshot
+# (regenerable from the scripts). Listed so a local re-run can't accidentally add them.
+*.log
+outputs/calib_math.json
+outputs/calib.json
+outputs/calib_smoke.json
+outputs/*_pilot.jsonl
+outputs/imp_smoke.jsonl
+outputs/rebuild.log

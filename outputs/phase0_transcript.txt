@@ -1,0 +1,77 @@
+=== ENV ===
+host: alan-Ubuntu  date: 2026-06-14T18:48:40Z
+GPU: NVIDIA GeForce RTX 4080 SUPER
+torch 2.12.0+cu130 | nnsight 0.7.0 | transformers 5.12.0
+
+============================================================
+=== scripts/phase0_smoke.py ===
+============================================================
+num_hidden_layers=28 hidden_size=1536 vocab_size=151936
+h12.shape=(1, 4, 1536) dtype=torch.bfloat16
+logits.shape=(1, 4, 151936) dtype=torch.bfloat16
+argmax next-token id=19 -> '4'
+SMOKE: PASS
+
+============================================================
+=== scripts/phase0_verify.py ===
+============================================================
+[A] Reconstruction check
+    manual-RMSNorm vs module norm: max|Δ| = 0.000e+00
+    lm_head(norm(h_last)) vs model logits: max|Δ| = 0.000e+00 (logit scale ~25.6)
+    per-position argmax agreement: True
+    [A] PASS
+[B] Logit lens (next-token top-1 accuracy by layer; teacher-forced)
+    embed: acc = 0.000  (0/14)
+       L0: acc = 0.000  (0/14)
+       L4: acc = 0.000  (0/14)
+       L8: acc = 0.000  (0/14)
+      L12: acc = 0.071  (1/14)
+      L16: acc = 0.071  (1/14)
+      L20: acc = 0.286  (4/14)
+      L24: acc = 0.643  (9/14)
+      L27: acc = 0.786  (11/14)
+    final-layer acc 0.786 vs early-max 0.000
+    [B] PASS
+[C] Determinism
+    greedy generation identical across 2 runs: True (55 tokens)
+    captured L12 activation bit-identical across 2 traces: True (max|Δ| = 0.000e+00)
+    [C] PASS
+
+=== Phase 0 verification summary ===
+   reconstruction: PASS
+       logit_lens: PASS
+      determinism: PASS
+          OVERALL: PASS
+
+============================================================
+=== scripts/phase0_spans.py ===
+============================================================
+[1] Curated guard test
+    intended sentences: 6, segmenter produced: 6
+    span round-trip (decoded a_i..b_i vs sentence):
+     [ok] tok[  0:  7] -> 'First, we set up the problem.'
+     [ok] tok[  8: 30] -> 'We want to compute the value of $x^2 + 1$ when x = 2.5.'
+     [ok] tok[ 31: 53] -> 'Recall that $x^2$ means x times x, e.g. $2^2 = 4$.'
+     [ok] tok[ 54: 71] -> 'So we have the steps: 1. square x, 2. add one.'
+     [ok] tok[ 72: 90] -> 'Plugging in gives 6.25 + 1 = 7.25.'
+     [ok] tok[ 91:103] -> 'Therefore the answer is $\\boxed{7.25}$.'
+    [1] PASS
+
+[2] Live CoT demonstration (greedy, 200 new tokens)
+    generated chars: 513
+    segmented into 12 sentences:
+     S0  tok[  0: 29] "To solve 12 times 13, I'll start by multiplying 12 by 10, which gives 120."
+     S1  tok[ 30: 47] "Then, I'll multiply 12 by 3, resulting in 36."
+     S2  tok[ 48: 68] 'Adding these two products together, 120 plus 36, equals 156.'
+     S3  tok[ 69: 84] 'Therefore, 12 multiplied by 13 is 156.'
+     S4  tok[ 85: 85] '</think>'
+     S5  tok[ 87:103] 'To solve \\( 12 \\times 13 \\), follow these steps:'
+     S6  tok[104:113] '1. **Breakdown the Multiplication:**'
+     S7  tok[116:142] '\\[\n   12 \\times 13 = 12 \\times (10 + 3)\n   \\]'
+     S8  tok[143:152] '2. **Distribute the Multiplication:**'
+     S9  tok[155:178] '\\[\n   = 12 \\times 10 + 12 \\times 3\n   \\]'
+     S10 tok[179:186] '3. **Calculate Each Part:**'
+     S11 tok[189:199] '\\[\n   12 \\times 10'
+
+=== Phase 0 span verification ===
+  curated guard+roundtrip: PASS

@@ -1,0 +1,41 @@
+uid	category	sentence	context_last
+gsm8k/640	Active Computation	If leather seats are $2,500, subtracting $500 gives $2,000.	3. Running boards: $500 less than the leather seats.
+gsm8k/601	Final Answer Emission	51 + 48 = 99 games.	In the third year, he buys 4 games a month, so 4 * 12 = 48 games.
+gsm8k/231	Problem Setup	Okay, so on Monday, Kylie collected 25 shells.	Robert on Monday: 20 shells Kylie on Monday: 20 + 5 = 25 shells
+gsm8k/857	Uncertainty Management	Alternatively, maybe the increase is 6000 over the previous day, but that would be an additive increase each day, which would make the amounts 4000, 8000, 14000, 20000, etc. But that would be a different interpretation.	So, maybe the pattern is: day 1: 4000, day 2: 8000, day 3: 14000, day 4: 20000, etc. So, the increase on day 3 is 6000, which is 8000 + 6000 = 14000.
+gsm8k/928	Active Computation	117 + 78 (Wednesday) = 195.	39 (Monday) + 78 (Tuesday) = 117.
+gsm8k/618	Problem Setup	Okay, let's see.	
+gsm8k/576	Final Answer Emission	Yep, that seems right.	So, 8,100 plus 108 is 8,208.
+gsm8k/601	Plan Generation	In the second year, he buys 2 games a month.	Then, he gets 5 games as Christmas, so 17 + 5 = 22 games after the first year.
+gsm8k/197	Final Answer Emission	So, putting it all together, that gives me 15,369.	Finally, the ten-thousands place: 1 minus 0 is 1.
+gsm8k/940	Plan Generation	Okay, so I have this problem about children performing mass drills.	
+gsm8k/601	Final Answer Emission	Third year, buys 48, gets 5, so 104.	Then, in the second year, he buys 24, so 22 + 24 = 46, gets 5, so 51.
+gsm8k/1011	Plan Generation	Okay, let me try to figure out this problem step by step.	
+gsm8k/785	Fact Retrieval	I know that a twenty is $20, and a quarter is $0.25.	First, I need to figure out how much each twenty and each quarter is worth.
+gsm8k/120	Uncertainty Management	First, I should figure out how many weeks are in a month.	Hmm, let me think.
+gsm8k/785	Active Computation	So, I need to calculate the total amount she spent on the quarters.	There were 140 quarters.
+gsm8k/604	Active Computation	On Wednesday, 4 times $16: 16 * 4.	Wait a second, let me double-check my calculations because it's easy to make a mistake with multiplication.
+gsm8k/174	Active Computation	60 divided by 12 is 5, so 5 * 19 = 95 minutes.	Let's compute that.
+gsm8k/57	Final Answer Emission	Yes, that seems correct.	If the bridge can take 5000 pounds, and the driver and empty truck are already on the bridge, then the remaining weight the truck can take is 5000 - 3755.
+gsm8k/601	Result Consolidation	So, that would be:	Next year, he buys 2 games a month.
+gsm8k/618	Active Computation	Remaining seats after parents: 54 - 18 = 36.	Parents: 54 / 3 = 18.
+gsm8k/640	Final Answer Emission	So, that seems consistent.	Then, 30,000 + 13,500 is indeed 43,500.
+gsm8k/350	Problem Setup	That's straightforward, so Monday's yoga is 1 hour.	First, on Monday, there's a one-hour yoga class.
+gsm8k/197	Active Computation	First, 8,417 + 9,092.	Let me check: 8,417 + 9,092 + 6,277.
+gsm8k/272	Active Computation	Let me try adding them all together:	Maybe adding all three items at once.
+gsm8k/857	Problem Setup	Okay, so I have this problem here about the amount of water passing through a river at a certain point.	
+gsm8k/411	Problem Setup	First, the cost of the first package is $400.	Let me write that down step by step.
+gsm8k/940	Plan Generation	Number of schools = 5	Let me write that down:
+gsm8k/1011	Final Answer Emission	So, the answer is 6,000 gallons.	So, that is, how much more water is needed to fill the tank.
+gsm8k/1070	Final Answer Emission	That seems right.	So, 3 * $6.00 = $18.00.
+gsm8k/272	Active Computation	Adding the cents: 0 + 5 + 5 = 10.	4.20 +9.45 +1.35 ------- ?
+gsm8k/763	Active Computation	- \( R_2 = 2 R_1 = 2 \times 50 = 100 \) - \( R_3 = 2 R_1 = 2 \times 50 = 100 \)	Now, let's find \( R_2 \) and \( R_3 \):
+gsm8k/940	Final Answer Emission	So, that's the same as before.	So, 5 schools, 5×40=200.
+gsm8k/411	Result Consolidation	Let me add that up: 1200 + 150 is 1350.	So, the total before discount is 1200 + 150.
+gsm8k/197	Active Computation	15,369 minus 9,092:	Wait, let me verify that again because I want to make sure I didn't make a mistake.
+gsm8k/174	Result Consolidation	Hmm, 60 * 100 is 6000, so subtract 60 * 5 = 300, so 6000 - 300 = 5700 seconds.	Let me calculate that: 60 * 95.
+gsm8k/785	Problem Setup	Okay, so Carrie got ten twenties and 140 quarters from her aunt for lunch.	
+gsm8k/411	Final Answer Emission	So, that part seems correct.	Hmm, 10% of 1350 is 135, so 20% is 270.
+gsm8k/99	Problem Setup	Okay, so she has 40 ledges, each with 2 potted plants.	She already has 2 potted plants on each of her 40 window ledges at her home.
+gsm8k/640	Active Computation	Let me add these up step by step.	- King cab upgrade: $7,500 - Leather seats: $2,500 - Running boards: $2,000 - Upgraded exterior light package: $1,500
+gsm8k/940	Final Answer Emission	That would be 5*7*8=280.	Maybe it's 5 rows each for 7 different schools?

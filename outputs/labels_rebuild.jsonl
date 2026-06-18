@@ -1,0 +1,944 @@
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem about Comet Halley and Bill's dad.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 3, "orig_sentence": "That's a pretty long period, but I guess that's why we have comets like Halley's returning every 75 years.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 7, "orig_sentence": "Hmm, that's a bit tricky, but let me break it down.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Since the comet orbits every 75 years, the next time the comet appears will be 75 years later from the first time.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 15, "orig_sentence": "Therefore, we have that:", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 19, "orig_sentence": "Wait, so solving for x would give me x = 90 - 75, which is x = 15.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 23, "orig_sentence": "If Bill was 15 when he saw the first comet, then his dad was 30.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 27, "orig_sentence": "So, that seems to check out.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 31, "orig_sentence": "So, 3 times 30 is 90, which is Bill's age when he saw the second time, which is 75 years after the first time.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 34, "orig_sentence": "For example, could it be that the second time he saw the comet was three times as old as his dad was when he saw the first time?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 38, "orig_sentence": "- First comet: dad is 30, bill is x.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 42, "orig_sentence": "- Therefore, x = 90 - 75 = 15.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 46, "orig_sentence": "Then, 75 years later, the comet comes again, so 15 + 75 = 90 years old, and his dad is 30 + 75 = 105.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 50, "orig_sentence": "For example, is the second time when he saw it three times as old as his dad's age when he saw the first?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 54, "orig_sentence": "So, that part is correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/991", "trace_idx": 0, "sent_index": 58, "orig_sentence": "So, the second time, his age was three times his father's age at the first time.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out how much each book costs.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 1, "orig_sentence": "So, Anna has a budget of $16.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 3, "orig_sentence": "Let me write that down: 16 minus 4 is 12.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 4, "orig_sentence": "So, she has $12 left.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 6, "orig_sentence": "Hmm, so that means she spent the same amount on each book.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 7, "orig_sentence": "The problem says she has $2 left in her budget.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 9, "orig_sentence": "Wait, let me make sure.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 10, "orig_sentence": "If she started with $16, spent $4, then bought 2 books, and has $2 left, then yes, she spent 16 - 4 - 2 = 10 dollars on the books.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 12, "orig_sentence": "Since both books cost the same, I need to divide the total amount spent by the number of books.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 13, "orig_sentence": "So, that would be 10 divided by 2.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 15, "orig_sentence": "So, each book costs $5.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 16, "orig_sentence": "Wait, let me just double-check.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 18, "orig_sentence": "She spent $4 already, so total spent is $4 plus $10, which is $14.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 19, "orig_sentence": "She started with $16, so she has $16 minus $14, which is $2 left.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 21, "orig_sentence": "So, yeah, each book costs $5.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 0, "sent_index": 22, "orig_sentence": "I think that makes sense.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so Anna is trying to buy books for her local library.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 3, "orig_sentence": "Because 16 minus 4 is 12.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 6, "orig_sentence": "Let me read it again.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 10, "orig_sentence": "If Anna has $2 left in her budget, how much did each of the books cost?\"", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 13, "orig_sentence": "But then it says she has $2 left.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 17, "orig_sentence": "But she bought 2 books, each costing the same amount.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 20, "orig_sentence": "So, 2x equals the total amount she spent, which is $14.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 24, "orig_sentence": "So, each book cost $7.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 27, "orig_sentence": "That leaves her with $2, which matches the problem.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 30, "orig_sentence": "Wait, hold on.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 34, "orig_sentence": "So, the total spent is budget minus what's left.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 37, "orig_sentence": "Since she bought two books at the same price, each book is 14 divided by 2, which is 7.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 41, "orig_sentence": "Is there a chance that she didn't have $2 left after buying the books?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 44, "orig_sentence": "So, 16 - (2x) = 2.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 48, "orig_sentence": "So, 4 + 10 = 14.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1115", "trace_idx": 1, "sent_index": 51, "orig_sentence": "Wait, so maybe another way to think about it is, her total expenditure is 16 minus 2, which is 14.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out this problem step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 5, "orig_sentence": "On the first day, they work in shifts.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 10, "orig_sentence": "Let me calculate that.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 15, "orig_sentence": "Let me compute that.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 21, "orig_sentence": "4,500 + 3,000 is 7,500, and then + 375 is 7,875.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 26, "orig_sentence": "18,000 - 7,875.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 31, "orig_sentence": "So, the remaining amount in the pond is 10,125 gallons.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 37, "orig_sentence": "On the second day, they work again in shifts.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 42, "orig_sentence": "2/3 of 4,500 is...", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 47, "orig_sentence": "So, 1/3 of that is 3,375 / 3, which is 1,125 gallons.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 54, "orig_sentence": "So, 10,125 - 4,125 = 6,000 gallons left in the tank after the second day.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 59, "orig_sentence": "Yes, that seems consistent.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 64, "orig_sentence": "Wanda and Ms. B decided to pump water from a pond to fill the tank in two days.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 70, "orig_sentence": "So, the answer is 6,000 gallons.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 75, "orig_sentence": "So, 6,000 gallons are still needed to fill the tank.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 0, "sent_index": 80, "orig_sentence": "Alternatively, maybe the question is asking how much water they have pumped, but it's not clear.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, let's try to figure out how much water is left to fill the tank.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 5, "orig_sentence": "On the first day:\n- Wanda filled 1/4 of the tank's capacity.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 11, "orig_sentence": "So that's (3/4) * 4,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 17, "orig_sentence": "So, after the first day, the tank has 7,875 gallons filled.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 23, "orig_sentence": "The problem states:", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 28, "orig_sentence": "She pumped 2/3 of what she did on the first day.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 34, "orig_sentence": "Now, Ms. B pumped 1/3 of the number she did on the first day.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 40, "orig_sentence": "Therefore, the total water pumped on the second day is 3,000 + 1,125.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 46, "orig_sentence": "First day: 7,875 gallons", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 51, "orig_sentence": "Wait, that's interesting.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 57, "orig_sentence": "- Ms. B: 3/4 of 4,500 is 3,375.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 66, "orig_sentence": "Total pumped: 7,875 + 4,125 = 12,000.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 72, "orig_sentence": "It says Wanda filled 1/4 on the first day, Ms. B filled 3/4 of Wanda's amount.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 77, "orig_sentence": "So, 6,000 gallons remaining.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 83, "orig_sentence": "Yeah, that seems consistent.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1011", "trace_idx": 1, "sent_index": 89, "orig_sentence": "Or is it that on the first day, they take shifts, but the total amount each of them pumps is as specified?", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out this grape problem.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 2, "orig_sentence": "Her brother used up 5 times as many grapes as Madeline to make grape juice.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 4, "orig_sentence": "We need to find out how many grapes there were at the beginning.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 7, "orig_sentence": "So, that's straightforward.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 9, "orig_sentence": "So, if Madeline ate 6, then her brother used 5 times 6 grapes.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 12, "orig_sentence": "Now, how many grapes are left after Madeline and her brother?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Let me denote the total number of grapes as G.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 17, "orig_sentence": "That simplifies to G - 36.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 19, "orig_sentence": "Each pie requires 12 grapes.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 21, "orig_sentence": "Calculating that: 4 times 12 is 48 grapes.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 24, "orig_sentence": "So, the remaining grapes after Madeline and her brother must equal the number of grapes used for pies.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 26, "orig_sentence": "Therefore, to find G, we can solve for it.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 29, "orig_sentence": "Adding 36 to both sides: G = 48 + 36", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 31, "orig_sentence": "So, G equals 84.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 34, "orig_sentence": "Madeline ate 6 grapes, brother used 5 times that, which is 30.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1236", "trace_idx": 0, "sent_index": 36, "orig_sentence": "Then, mother used 4 pies, each needing 12, so 48 grapes.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Alright, let's see.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Area is calculated by multiplying length by width, right?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 10, "orig_sentence": "Now, the cost of the carpet is $12 per square foot.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 15, "orig_sentence": "But wait, there's also padding underneath the carpet, which costs $2 per square foot.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 20, "orig_sentence": "So, the padding will cost $432.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 25, "orig_sentence": "The contractor charges $4 per square foot to remove the old carpet.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 30, "orig_sentence": "So, the removal fee is $864.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 35, "orig_sentence": "30 times 216 is 6480, and 4 times 216 is 864.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 40, "orig_sentence": "Let me do that step by step.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 45, "orig_sentence": "3888 plus 7000 is 10888, and then plus 344 is 11232.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 50, "orig_sentence": "That seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 55, "orig_sentence": "4. Total for carpet and padding: 2592 + 432 = 3024.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 61, "orig_sentence": "6. Installation cost: 34 x 216.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 66, "orig_sentence": "7. Adding all together: 3024 (carpet + padding) + 864 (removal) + 7344 (installation).", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 71, "orig_sentence": "So, the total cost is $11,232.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 0, "sent_index": 76, "orig_sentence": "So, 6800 + 544 = 7344.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so Michael wants to replace his carpet in his bedroom, and I need to figure out how much it will cost him.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 4, "orig_sentence": "Let me write that down: 18 feet multiplied by 12 feet.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 9, "orig_sentence": "Now, moving on to the costs.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 13, "orig_sentence": "So, each square foot is $14.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 18, "orig_sentence": "Adding those together, 2800 plus 224 is 3024.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 22, "orig_sentence": "So, I need to calculate the removal cost and the installation cost separately and then add them together.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 27, "orig_sentence": "Now, the installation cost: 216 square feet times $34 per square foot.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 31, "orig_sentence": "let's see, 10 times 34 is 340, and 6 times 34 is 204.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 36, "orig_sentence": "Now, to find the total cost, I need to add the removal cost and the installation cost together.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 41, "orig_sentence": "Wait, let me double-check my calculations to make sure I didn't make a mistake.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 45, "orig_sentence": "2,800 plus 224 is 3,024.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 50, "orig_sentence": "For the installation cost: 34 times 216.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 54, "orig_sentence": "Therefore, 6,800 plus 544 is 7,344.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 59, "orig_sentence": "Yep, that seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 63, "orig_sentence": "Yep, same result.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/576", "trace_idx": 1, "sent_index": 68, "orig_sentence": "The contractor removes the old carpet at $4 per square foot, which is 216 times 4 equals $864, and installs it at $34 per square foot, which is 216 times 34 equals $7,344.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem here about the amount of water passing through a river at a certain point.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Then, after a day of heavy rain, the amount doubles.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 9, "orig_sentence": "Now, the problem says that the volume increases by 6000 gallons on the third day.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Is the increase happening on the third day relative to the previous day, or is it cumulative?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 19, "orig_sentence": "So, if on the first day it's 4000, then on the second day it doubles to 8000, and on the third day, it increases by 6000, which would be 8000 + 6000 = 14000.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 24, "orig_sentence": "So, that would make the total on the third day 14000.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 28, "orig_sentence": "But hold on, let me think again.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 33, "orig_sentence": "So, that's a bit ambiguous.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 38, "orig_sentence": "Therefore, the total amount on the third day is 14000 gallons.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 43, "orig_sentence": "Then, on the second day, it doubles: V_2 = 2 * V_1 = 8000.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 48, "orig_sentence": "It could also mean that the total increase over the three days is 6000, but that seems less likely because it's specifically on the third day.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 52, "orig_sentence": "Alternatively, maybe the increase is 6000 over the previous day, but that would be an additive increase each day, which would make the amounts 4000, 8000, 14000, 20000, etc. But that would be a different interpretation.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 57, "orig_sentence": "But let me just make sure.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 62, "orig_sentence": "But in that case, on the third day, it's 16000, which is 8000 doubled, not an increase of 6000.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 67, "orig_sentence": "That seems correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/857", "trace_idx": 0, "sent_index": 72, "orig_sentence": "Wait, but let me think of another way.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Richard wants to set up a soda fountain experiment in his backyard.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 3, "orig_sentence": "The question is, how many seconds total will it take him to set off all the fountains?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 6, "orig_sentence": "Since the driveway is 24 feet wide and he puts a bottle every 3 feet, I can divide the total width by the distance between each bottle.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 10, "orig_sentence": "Wait, but does he start at the first bottle?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 13, "orig_sentence": "Because if you have 2 bottles, there's 1 interval, right?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 17, "orig_sentence": "So, that's 7 intervals, each taking 5 seconds.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 20, "orig_sentence": "So, would it take 35 seconds?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Each interval takes 5 seconds, so 7 \u00d7 5 = 35 seconds.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 27, "orig_sentence": "If he starts at the first bottle, then moving to the next is one interval, right?", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 30, "orig_sentence": "So, 35 seconds in total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 34, "orig_sentence": "Wait, hold on, that's 7 intervals, each of 3 feet, so 7 \u00d7 3 = 21 feet.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 37, "orig_sentence": "The problem doesn't specify whether the last bottle needs to be at the edge, but since the width is 24 feet, starting at 0 and placing the last at 21 is within the width.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 41, "orig_sentence": "Therefore, the total time will be 35 seconds.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 44, "orig_sentence": "Then, from the second to the third, another 3 feet, another 5 seconds, and so on until he reaches the eighth bottle.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 48, "orig_sentence": "Alternatively, if he starts at the first bottle, and then needs to set off all the fountains, so he needs to go through each interval, so 7 intervals.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 0, "sent_index": 51, "orig_sentence": "Alternatively, if he starts at the first bottle, and each subsequent bottle is 3 feet apart, so the number of intervals is one less than the number of bottles.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, let's see.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 2, "orig_sentence": "His driveway is 24 feet wide.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 4, "orig_sentence": "Alright, so if the driveway is 24 feet wide and he's putting a bottle every 3 feet, I can probably divide 24 by 3 to find out how many intervals there are.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 7, "orig_sentence": "But wait, does that mean he needs 8 bottles or 9?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 9, "orig_sentence": "If you start at the first bottle, then each subsequent bottle is 3 feet apart.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 12, "orig_sentence": "Wait, no. Hold on, if you have 8 intervals, the number of bottles is 8 + 1, which is 9.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 14, "orig_sentence": "Let me confirm that: starting at 0, 3, 6, 9, 12, 15, 18, 21, 24. Yep, that's 9 bottles.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 17, "orig_sentence": "So, starting from the first bottle, how many trips does he need to make to get to each subsequent bottle?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 19, "orig_sentence": "So, starting from bottle 1, how many intervals does he need to cover?", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 21, "orig_sentence": "Wait, hold on, if he starts at bottle 1, then to get to the last bottle, he has to go through 8 intervals, right?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 24, "orig_sentence": "So, total time is 8 trips multiplied by 5 seconds per trip.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 26, "orig_sentence": "So, it should take him 40 seconds in total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 29, "orig_sentence": "Let's see, starting at bottle 1, then bottle 2 is the first trip, which takes 5 seconds.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 31, "orig_sentence": "So, that's 8 trips.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 34, "orig_sentence": "Alternatively, sometimes when you're moving from one point to another, you can calculate the number of steps or intervals.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1035", "trace_idx": 1, "sent_index": 36, "orig_sentence": "So, 8 intervals, which means 8 steps between the 9 bottles.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Alright, let's figure out how much money Watson made in April.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 2, "orig_sentence": "So, Watson works a 10-hour shift each day, and he does this five days a week.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Let me write that down: 10 hours/day * 5 days/week.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 7, "orig_sentence": "Wait, hold on, he works five days a week, each day 10 hours.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 9, "orig_sentence": "Got that part.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 12, "orig_sentence": "So, to find out his weekly earnings from his hourly wage, we need to multiply his hours worked in a week by his hourly rate.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Let me calculate that: 50 * 10 is 500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 17, "orig_sentence": "And the question says that the company performed very well for the whole month of April.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 19, "orig_sentence": "Since April has 4 weeks, right?", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 21, "orig_sentence": "So, let me figure out how much his total earnings are.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Now, since April has 4 weeks, we need to multiply his weekly earnings by 4 to get his total for the month.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 26, "orig_sentence": "So, Watson made $3200 in April.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 29, "orig_sentence": "50 hours * $10/hour is $500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 31, "orig_sentence": "4 weeks: 800*4=3200.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 34, "orig_sentence": "Let me just recap: 10 hours/day * 5 days = 50 hours/week.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/304", "trace_idx": 0, "sent_index": 36, "orig_sentence": "Plus $300 bonus = $800/week.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so I need to figure out how much money Watson made in April.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 2, "orig_sentence": "First, Watson works a 10-hour shift each day, and he does this five days a week.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 5, "orig_sentence": "Let me write that out: 10 hours/day * 5 days = 50 hours per week.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 8, "orig_sentence": "To find out how much he makes in a week from his hourly wage, I need to multiply the number of hours by his hourly rate.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 10, "orig_sentence": "Let me do that multiplication: 50 * 10 = $500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 13, "orig_sentence": "The problem says he gets a $300 bonus each week if the company performs well, and it's mentioned that this bonus applies for the whole month of April.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 16, "orig_sentence": "Since there are 30 days in April and he works five days a week, I can divide 30 by 5 to get the number of weeks.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 18, "orig_sentence": "That means he gets a bonus each week for six weeks.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 21, "orig_sentence": "Now, to find out his total earnings for April, I need to add his weekly earnings from the hourly wage and his total bonus.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 24, "orig_sentence": "Wait, let me double-check my calculations to make sure I didn't make a mistake.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 26, "orig_sentence": "50 hours * $10/hour = $500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 29, "orig_sentence": "6 weeks * $300 = $1800.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 32, "orig_sentence": "But let me think if there's any other factor I might have missed.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 34, "orig_sentence": "The bonus is a one-time payment each week if the company performs well for the whole month.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 37, "orig_sentence": "Just to recap:", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/304", "trace_idx": 1, "sent_index": 40, "orig_sentence": "- Total: $500 + $1800 = $2300.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem where Rita is hand-picking Junebugs every summer.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Then, on both Tuesday and Wednesday, she removed twice as many as she did on Monday.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 8, "orig_sentence": "Monday: 39 Junebugs.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 12, "orig_sentence": "Friday: 57 Junebugs.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 16, "orig_sentence": "Let me compute that.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Now, let me add up all these numbers to get the total number of Junebugs picked over the week.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 24, "orig_sentence": "117 + 78 (Wednesday) = 195.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 28, "orig_sentence": "Now, to find the average number of Junebugs she removes per day, I need to divide the total by the number of days.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 33, "orig_sentence": "Wait, let me double-check that division.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 37, "orig_sentence": "Let me just make sure I didn't make a mistake in adding up the Junebugs.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 41, "orig_sentence": "Wednesday: 78.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 45, "orig_sentence": "Let me add them two at a time:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 49, "orig_sentence": "243 + 57 = 300.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 53, "orig_sentence": "So, the average is 60 Junebugs per day.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 57, "orig_sentence": "So, to recap:", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/928", "trace_idx": 0, "sent_index": 61, "orig_sentence": "- Thursday: 48", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem here: \"Jerry is twice as old as he was 5 years ago.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 3, "orig_sentence": "I think it's a bit tricky, but if I break it down, it should make sense.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 6, "orig_sentence": "Let's say Jerry is currently x years old.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 10, "orig_sentence": "Let me think about what that means.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 13, "orig_sentence": "So, putting that together, I can write the equation: x = 2*(x - 5).", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 17, "orig_sentence": "Let's expand the right side of the equation.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Hmm, so now I have x on both sides.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Which simplifies to:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 27, "orig_sentence": "10 = x", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 30, "orig_sentence": "If he's 10 now, then 5 years ago he was 5 years old.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 34, "orig_sentence": "But the question is asking, \"How old will Jerry be in 3 years?\"", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 37, "orig_sentence": "Five years ago, Jerry was 5.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 41, "orig_sentence": "That makes sense.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 44, "orig_sentence": "So, the statement is about his current age being twice his age 5 years ago.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 48, "orig_sentence": "Just to recap:", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/595", "trace_idx": 0, "sent_index": 51, "orig_sentence": "3. Currently, Jerry is twice that age: x = 2*(x - 5).", "category_index": 3, "category": "Fact Retrieval", "raw": "3"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Susan earns $5 every 10 minutes for an online task she does.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 5, "orig_sentence": "First, let me figure out how much time Susan actually spends on the online task.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 11, "orig_sentence": "3 hours is 180 minutes.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 16, "orig_sentence": "To do that, I can divide the total time she's working on the task by the time it takes her to earn money.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Wait, let me double-check.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 27, "orig_sentence": "15 times $5 is indeed $75.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 33, "orig_sentence": "But she takes a 30-minute break each time.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 38, "orig_sentence": "Then she takes a break until 9:40 a.m.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 44, "orig_sentence": "to 11:00 a.m.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 49, "orig_sentence": "So, 30 minutes of work and 60 minutes of break.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 55, "orig_sentence": "But she takes a 30-minute break during this time.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 60, "orig_sentence": "If she works for 150 minutes, each 10 minutes is an interval, so 150 \u00f7 10 = 15.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 66, "orig_sentence": "So, the total time she earns money is 150 minutes, which is 15 intervals of 10 minutes each, so 15 x $5 = $75.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 71, "orig_sentence": "2.5 hours is 150 minutes.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 77, "orig_sentence": "Therefore, the total time she works is 3 hours minus 0.5 hours, which is 2.5 hours.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/292", "trace_idx": 0, "sent_index": 82, "orig_sentence": "Alternatively, I can compute how much she earns per hour and then multiply by the number of hours she's working.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out how many logs Carson needs to burn to keep his house warm enough so the pipes don't freeze.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 3, "orig_sentence": "So, we need to make sure the inside temperature doesn't go below 32 degrees.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 6, "orig_sentence": "But during the night, it's 33 degrees colder than during the day.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 9, "orig_sentence": "Let me do that subtraction: 45 - 33 equals 12 degrees.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 12, "orig_sentence": "Wait, 45 minus 30 is 15, and then minus 3 more is 12.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 15, "orig_sentence": "That's quite cold!", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 18, "orig_sentence": "That means we need to heat the house enough so that even the night temperature doesn't drop below 32 degrees.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 21, "orig_sentence": "So, each log contributes a 5-degree increase in temperature.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 25, "orig_sentence": "The night temperature is 12 degrees.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 28, "orig_sentence": "So, the logs need to provide a heating of 20 degrees.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 31, "orig_sentence": "So, does that mean Carson needs to burn 4 logs?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 34, "orig_sentence": "Adding that to the night temperature of 12 degrees gives 12 + 20 = 32 degrees.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 37, "orig_sentence": "Is there a chance that he might need more logs?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 40, "orig_sentence": "So, 12 + 15 = 27, which is still below 32.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 43, "orig_sentence": "So, 4 logs is the minimum needed.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/789", "trace_idx": 0, "sent_index": 46, "orig_sentence": "So, we don't need to consider time here, just the total heat provided by the logs.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I need to figure out how much it will cost Dennis to buy 6 pounds of butter, right?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 5, "orig_sentence": "So, if he makes 6 dozen croissants, how much butter does that require?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Now, the grocery store has a promotion: \"buy one pound of butter, get one half off.\"", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So, for two pounds, he pays full for one and half price for the other, totaling 1.5 pounds at the discounted price.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 21, "orig_sentence": "So, for two pounds, he pays full for the first pound and half price for the second, so the total is 1.5 pounds.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 26, "orig_sentence": "So, for each two pounds, he only pays for one pound at full price and gets another at half price.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 32, "orig_sentence": "1 pound * $4.00 + 1 pound * ($4.00 / 2) = $4.00 + $2.00 = $6.00 per promotion.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 37, "orig_sentence": "Each group costs $6.00, so 3 groups would be $18.00.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 42, "orig_sentence": "So, how much does he save?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 47, "orig_sentence": "So, 6 pounds would be 6 * $3.00 = $18.00.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 52, "orig_sentence": "First, the number of pounds needed: 6. Correct.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 58, "orig_sentence": "That seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 63, "orig_sentence": "So, 6 pounds would cost 6 * $3.00 = $18.00.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 68, "orig_sentence": "Yeah, that's consistent.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 73, "orig_sentence": "Fourth pound: $2.00", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1070", "trace_idx": 0, "sent_index": 78, "orig_sentence": "Next two: $4 + $2 = $6", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I need to figure out how long all of Peyton's after-work activities take.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 3, "orig_sentence": "That's straightforward, so Monday's yoga is 1 hour.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 7, "orig_sentence": "Okay, so Tuesday's cooking class is 3 hours.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 10, "orig_sentence": "I'll note that down.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Hmm, so is it half as long as the cooking class, which is on Thursday, or is it half as long as the cooking class on another day?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 18, "orig_sentence": "So, that's 3 hours, as calculated earlier.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 22, "orig_sentence": "On Friday, there are two hours of errands.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 26, "orig_sentence": "Now, to find the total time, I need to add all these durations together.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 30, "orig_sentence": "First, Monday and Tuesday: 1 + 3 = 4 hours.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 33, "orig_sentence": "Finally, Friday: 6 + 2 = 8 hours.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 37, "orig_sentence": "That's clear.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 41, "orig_sentence": "Wednesday: half-hour, which is 0.5.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 49, "orig_sentence": "1 + 3 is 4.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 53, "orig_sentence": "Yes, that seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 56, "orig_sentence": "Let me add 1 and 3: 4.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 0, "sent_index": 61, "orig_sentence": "So, 8 hours in total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Alright, let's try to figure out how many hours Peyton has for her after-work activities.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 3, "orig_sentence": "First, she scheduled a one-hour yoga class on Monday.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 7, "orig_sentence": "Since Monday was 1 hour, three times that would be...", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 10, "orig_sentence": "Then, on Wednesday, there's a half-hour cheese-tasting event.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 14, "orig_sentence": "Wait, hold on, that seems a bit confusing.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 17, "orig_sentence": "So is the museum tour half of that?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 21, "orig_sentence": "Okay, so yes, it's half the duration of the cooking class on Thursday.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 25, "orig_sentence": "Finally, on Friday, she has two hours of errands.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 29, "orig_sentence": "To find the total time, I just need to add all these together.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 32, "orig_sentence": "Adding Tuesday: 1 + 3 = 4 hours.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 36, "orig_sentence": "Wait, let me check that again.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 39, "orig_sentence": "Thursday is 1.5, so 4.5 + 1.5 is 6.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 43, "orig_sentence": "Let me think if I missed any details.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 46, "orig_sentence": "That's five days, and each day has one activity with its own time.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 50, "orig_sentence": "Yes, that's correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/350", "trace_idx": 1, "sent_index": 53, "orig_sentence": "That seems like a reasonable amount of time, considering a yoga class is one hour, cooking is three, cheese-tasting is half, museum tour is half of cooking, and errands take two hours.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem about children performing mass drills.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 3, "orig_sentence": "They stand 8 in a row.\"", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 7, "orig_sentence": "And there are 5 different schools mentioned here.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 10, "orig_sentence": "It says, \"they stand 8 in a row and there are 7 rows each for 5 different Schools.\"", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Maybe that's a typo or something.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 17, "orig_sentence": "Hmm, the wording is a bit confusing.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 21, "orig_sentence": "Or is it 5 rows each for 5 schools?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 25, "orig_sentence": "No, that doesn't make sense.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 29, "orig_sentence": "That would make sense.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 33, "orig_sentence": "Number of schools = 5", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 36, "orig_sentence": "Total children = 5 * 7 * 8", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 40, "orig_sentence": "The problem says, \"they stand 8 in a row and there are 7 rows each for 5 different Schools.\"", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 43, "orig_sentence": "Then, with 5 schools, it's 5*56=280.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 47, "orig_sentence": "So, the total number of children is 280.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 50, "orig_sentence": "That would be 5*7*8=280.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 0, "sent_index": 54, "orig_sentence": "So, 7 rows, each with 5 different schools, each school having 8 children per row.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Alright, so I have this problem here about a children's day celebration.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 5, "orig_sentence": "Let me try to break this down.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 10, "orig_sentence": "Or is it 7 rows in total, each containing 8 children?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 15, "orig_sentence": "So, 7 schools with 8 children each.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 20, "orig_sentence": "But wait, the problem says there are 5 different schools.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 25, "orig_sentence": "5 x 56: 5 x 50 is 250, and 5 x 6 is 30, so 250 + 30 = 280.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 30, "orig_sentence": "Hmm, the wording is a bit ambiguous.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 35, "orig_sentence": "So, the first part is \"they stand 8 in a row,\" which is 8 children per row.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 41, "orig_sentence": "So, each school has 1 row, with 8 children each.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 46, "orig_sentence": "Wait, I'm getting confused.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 51, "orig_sentence": "So, each school has one row, 8 children each.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 56, "orig_sentence": "Let's see.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 61, "orig_sentence": "Hmm, in standard English, when you have something like \"each for X,\" it usually refers to each instance having X.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 66, "orig_sentence": "So, 5 schools, each with 7 rows, 8 children each.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 71, "orig_sentence": "They stand 8 in a row and there are 7 rows each for 5 different Schools.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 1, "sent_index": 76, "orig_sentence": "Therefore, the answer is 280.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 0, "orig_sentence": "Okay, so I need to figure out how many children can be in the drill for the children's day celebration.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 5, "orig_sentence": "Hmm, okay, so each group is a school, and each school has 5 rows of 8 children each.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 11, "orig_sentence": "Calculating that, 5 times 8 is 40.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 17, "orig_sentence": "So, if each school has 40 children and there are 5 schools, the total number of children is 200.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 23, "orig_sentence": "Maybe the problem is set up such that the 7 rows refer to something else?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 28, "orig_sentence": "So, for one school, it's 8, 8, 8, 8, 8. That's 40 children.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 34, "orig_sentence": "It's just a straightforward multiplication problem.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 40, "orig_sentence": "Wait, maybe it's 7 rows in total, each school having 5 rows?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 46, "orig_sentence": "So, maybe it's 7 rows across all schools, each school has 5 rows.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 51, "orig_sentence": "That doesn't make sense because you can't have a fraction of a school.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 57, "orig_sentence": "Yes, that seems consistent.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 63, "orig_sentence": "So, that's the same as before.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 69, "orig_sentence": "So, the way it's written is that they stand 8 in a row, which is per row.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 74, "orig_sentence": "Wait, that doesn't make sense.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 80, "orig_sentence": "So, that would be 5\u00d77=35 rows.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/940", "trace_idx": 2, "sent_index": 86, "orig_sentence": "But the problem is, if there are 7 rows each for 5 different Schools, then 7 rows in total, each school has 5 rows.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I need to figure out how many boxes can be loaded onto this truck without breaking the bridge's weight limit.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 2, "orig_sentence": "The bridge can carry no more than 5000 pounds.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Each box weighs 15 pounds, and they all are identical.", "category_index": 3, "category": "Fact Retrieval", "raw": "3"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 8, "orig_sentence": "- Bridge capacity: 5000 pounds\n- Driver + empty truck weight: 3755 pounds\n- Each box weight: 15 pounds\n- Number of boxes: Let's call this 'n'", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Let me write that as an equation:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Let me think.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 16, "orig_sentence": "Yes, that seems correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 19, "orig_sentence": "Each box is 15 pounds, so the number of boxes is 1245 divided by 15.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Hmm, let me do the division step by step.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 25, "orig_sentence": "1245 - 1200 is 45.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 28, "orig_sentence": "So, 1245 \u00f7 15 = 83.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Wait, but let me double-check my calculations to be sure.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 33, "orig_sentence": "15 \u00d7 3 is 45.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 36, "orig_sentence": "So, 83 boxes would add up to 1245 pounds, which, when added to the driver and empty truck's 3755 pounds, gives 3755 + 1245 = 5000 pounds exactly.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 39, "orig_sentence": "But wait, just to make sure, let me think about if we can actually load 83 boxes.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/57", "trace_idx": 0, "sent_index": 42, "orig_sentence": "So, if we try to load one more box, that would be 84 boxes \u00d7 15 = 1260, which would make the total weight 3755 + 1260 = 5015, which is over the limit.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I need to find out how many kids are in the city of Soda.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 5, "orig_sentence": "First, I know that the total population is the sum of men, women, and children.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 10, "orig_sentence": "We can rearrange this to find the number of children:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 15, "orig_sentence": "Let me do that calculation.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 21, "orig_sentence": "Hmm, I can't do that, so I need to borrow from the next digit.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 26, "orig_sentence": "Then the thousands place: 3 minus 8.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 31, "orig_sentence": "So, putting it all together, that gives me 15,369.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 36, "orig_sentence": "Yeah, that's correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 42, "orig_sentence": "Starting from the rightmost digit:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 47, "orig_sentence": "16 - 9 is 7.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 52, "orig_sentence": "So, I need to borrow from the ten-thousands place.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 57, "orig_sentence": "15,369 minus 9,092:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 63, "orig_sentence": "Hundreds place: 2 - 0 = 2.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 68, "orig_sentence": "So, writing it all together, it's 6,277.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 73, "orig_sentence": "First, 8,417 + 9,092.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 0, "sent_index": 78, "orig_sentence": "So total is 17,000 + 509 = 17,509.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so I need to find out how many kids are in the city of Soda.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 3, "orig_sentence": "The rest must be children, right?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 7, "orig_sentence": "Number of men = 8,417.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 10, "orig_sentence": "Let me calculate that.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 14, "orig_sentence": "Adding the thousands: 8,000 + 9,000 is 17,000.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 17, "orig_sentence": "Wait, 17 plus 92 is 109.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 21, "orig_sentence": "So, 23,786 minus 18,409.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 24, "orig_sentence": "Hmm, can't do that, so I'll borrow from the tens place.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 28, "orig_sentence": "Hundreds place: 7 minus 4 is 3.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 31, "orig_sentence": "The ten-thousands digit is 2, so it becomes 1, and the thousands digit becomes 13.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 35, "orig_sentence": "Wait, let me check that again because it's easy to make a mistake with borrowing.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 38, "orig_sentence": "So, 16 - 9 = 7.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 42, "orig_sentence": "13 - 8 = 5.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 45, "orig_sentence": "Yeah, that seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 49, "orig_sentence": "Let's add the thousands: 18,000 + 5,000 = 23,000.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/197", "trace_idx": 1, "sent_index": 52, "orig_sentence": "So, 700 + 86 = 786.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let's see.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 2, "orig_sentence": "Hmm, the auditorium has 4 rows with 18 seats each.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Let me write that down.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 6, "orig_sentence": "That would be 4 \u00d7 18.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 9, "orig_sentence": "So, there are 72 seats in total.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 11, "orig_sentence": "So, how many seats were taken by the administrators?", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 13, "orig_sentence": "Let me calculate that.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 15, "orig_sentence": "So, 18 seats were occupied by the administrators.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 18, "orig_sentence": "So, I need to figure out how many of those 54 seats were taken by the parents and how many by the students.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 20, "orig_sentence": "So, let me compute that.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Let me do that division.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 24, "orig_sentence": "So, 18 seats were occupied by the parents.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 27, "orig_sentence": "Therefore, the number of students is 36.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 29, "orig_sentence": "Total seats: 4 rows \u00d7 18 seats = 72.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 31, "orig_sentence": "Remaining seats: 72 - 18 = 54.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/618", "trace_idx": 0, "sent_index": 33, "orig_sentence": "Remaining seats after parents: 54 - 18 = 36.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out how much money Howard has left after spending at the arcade on three different days.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 2, "orig_sentence": "The problem says he spends $8 on Monday, then twice as much on Tuesday, and four times as much on Wednesday.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 5, "orig_sentence": "That's straightforward.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 8, "orig_sentence": "Hmm, 100 minus 8 is...", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Now, moving on to Tuesday.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Let me calculate that: 2 * 8 = 16.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 17, "orig_sentence": "So, 92 - 16.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 19, "orig_sentence": "So, after Tuesday, he has $76 left.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Since he spent $16 on Tuesday, four times that would be 4 * 16.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 25, "orig_sentence": "Now, subtracting that from his remaining money, which is $76.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 27, "orig_sentence": "Hmm, 76 minus 60 is 16, minus 4 more is 12.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 30, "orig_sentence": "On Wednesday, 4 times $16: 16 * 4.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 33, "orig_sentence": "So, subtracting 64 from 76: 76 - 60 is 16, minus 4 is 12.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 35, "orig_sentence": "So, starting with $100, after Monday he has $92, after Tuesday $76, and after Wednesday $12 left.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 38, "orig_sentence": "On Tuesday, he spends twice as much at the arcade as he did on Monday.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/604", "trace_idx": 0, "sent_index": 41, "orig_sentence": "Yep, that's all the information given.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Antonella sold some goods worth $2500, and the company pays her a commission-based salary.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 2, "orig_sentence": "I need to calculate how much she earned.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 4, "orig_sentence": "But if you sell more than $1000, you get an additional 10% commission on top of the initial 30%.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 7, "orig_sentence": "That's more than $1000, so she gets two different commission rates.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 9, "orig_sentence": "First, calculate the commission for the initial $1000.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 11, "orig_sentence": "let me do that math.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Got that part.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So, for this $1500, she gets an additional 10% commission.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 19, "orig_sentence": "let me calculate that.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 21, "orig_sentence": "So, that's the second part.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 23, "orig_sentence": "The first part was $300 and the second part was $150.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 26, "orig_sentence": "30% of 1000 is definitely 300.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 28, "orig_sentence": "Adding them together is 300 + 150, which is 450.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Just to visualize it another way: if she sells $1000, she gets $300.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 33, "orig_sentence": "So, for $2500, she has 1500 dollars beyond $1000.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/552", "trace_idx": 0, "sent_index": 35, "orig_sentence": "So, $300 + $150 is $450.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Carrie has ten twenties and 140 quarters.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 2, "orig_sentence": "She used all the quarters and 3/5 of the twenties.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 5, "orig_sentence": "I know that a twenty is $20, and a quarter is $0.25.", "category_index": 3, "category": "Fact Retrieval", "raw": "3"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 8, "orig_sentence": "Now, Carrie spent all the quarters.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 11, "orig_sentence": "To do that, I can multiply the number of quarters by the value of each quarter.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Hmm, 100 quarters would be $25 because 100 * 0.25 is $25.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So, adding those together, 25 + 10 is $35.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 19, "orig_sentence": "She has ten twenties.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Then, 3/5 of 10 twenties would be (3/5) * 10.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 25, "orig_sentence": "Now, each twenty is $20, so 6 twenties would be 6 * $20.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 28, "orig_sentence": "Now, to find the total amount she spent on lunch, I need to add the money she spent on quarters and the money she spent on twenties.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Let me add those together: 35 + 120 is 155.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 33, "orig_sentence": "Starting with the quarters: 140 quarters * $0.25 is $35.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 37, "orig_sentence": "10 divided by 5 is 2, so 2 times 3 is 6 twenties.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 40, "orig_sentence": "Adding them together: 35 + 120.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 0, "sent_index": 43, "orig_sentence": "So, Carrie spent a total of $155 on lunch.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so Carrie got ten twenties and 140 quarters from her aunt for lunch.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 2, "orig_sentence": "I need to figure out how much money she spent in total.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 4, "orig_sentence": "First, I should figure out how much each twenty and each quarter is worth.", "category_index": 3, "category": "Fact Retrieval", "raw": "3"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 7, "orig_sentence": "Now, Carrie spent all the quarters.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 9, "orig_sentence": "So, I need to calculate the total amount she spent on the quarters.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 12, "orig_sentence": "140 multiplied by 0.25.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 14, "orig_sentence": "So, 140 divided by 4 is 35.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 17, "orig_sentence": "Each twenty is $20, so I need to find 3/5 of $20.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 19, "orig_sentence": "3 divided by 5 is 0.6, and 0.6 multiplied by 20 is...", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 21, "orig_sentence": "0.6 times 20 is 12.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 24, "orig_sentence": "That would be $35 plus $12.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 26, "orig_sentence": "35 plus 12 is 47.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 29, "orig_sentence": "Starting with the quarters: 140 quarters times $0.25.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 31, "orig_sentence": "So, that part seems right.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 34, "orig_sentence": "So, that's correct too.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/785", "trace_idx": 1, "sent_index": 36, "orig_sentence": "Adding those together, 12 plus 35 is 47.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Billy is preparing for a big family reunion, and he needs to peel and cut 60 potatoes.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 3, "orig_sentence": "But wait, the problem says it takes Billy about a minute and a half to peel a potato, and only 5 seconds to cut it up.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 7, "orig_sentence": "Maybe I should break it down into peeling and cutting separately.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 10, "orig_sentence": "But wait, 1.5 minutes is the same as 90 seconds, right?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 14, "orig_sentence": "Yeah, that's correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 17, "orig_sentence": "But if he has 60 potatoes, is it just 60 times 95 seconds?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 21, "orig_sentence": "So, for each potato, he spends 90 seconds peeling and 5 seconds cutting, so each potato takes 95 seconds in total.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Hmm, 60 * 100 is 6000, so subtract 60 * 5 = 300, so 6000 - 300 = 5700 seconds.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 28, "orig_sentence": "So, 95 minutes in total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 32, "orig_sentence": "So, each potato is 1.5 + 5 = 2.5 minutes?", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 35, "orig_sentence": "So, maybe each potato is 1.5 minutes to peel, and then 5 seconds to cut, which is 5/60 minutes.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 39, "orig_sentence": "1.5 is 18/12, so 18/12 + 1/12 = 19/12 minutes per potato.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 42, "orig_sentence": "60 divided by 12 is 5, so 5 * 19 = 95 minutes.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 46, "orig_sentence": "But just to double-check, if each potato takes 1.5 minutes to peel and 5 seconds to cut, and he has 60 potatoes, how else can I compute the total time?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 49, "orig_sentence": "60 * 1.5 is 90 minutes.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/174", "trace_idx": 0, "sent_index": 53, "orig_sentence": "So, total time is 90 minutes + 5 minutes = 95 minutes.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Alright, let's tackle this pizza problem.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 1, "orig_sentence": "So, four friends ordered four pizzas for a total of $64.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 3, "orig_sentence": "Hmm, okay, let me break this down step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Well, it's already given as $30, right?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 6, "orig_sentence": "So, that's straightforward.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 8, "orig_sentence": "So, maybe I should subtract the $30 from the total to find out how much the other two pizzas cost altogether.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 10, "orig_sentence": "So, the remaining two pizzas cost $64 - $30.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Let me calculate that.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 14, "orig_sentence": "So, the other two pizzas together cost $34.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 16, "orig_sentence": "It says they cost the same amount.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 17, "orig_sentence": "So, if the total for the two is $34, and each pizza costs the same, then I can divide 34 by 2 to get the cost per pizza.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 19, "orig_sentence": "So, each of the remaining two pizzas costs $17.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 21, "orig_sentence": "So, four pizzas total, $64.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Two pizzas at $30, so $30 for two.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Divided by two, that's $17 each.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/781", "trace_idx": 0, "sent_index": 26, "orig_sentence": "I don't think I made any mistakes here.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Alright, let's try to figure out how many pounds of gravel Gary's truck can carry.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 2, "orig_sentence": "Their trucks can carry different amounts of gravel.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 4, "orig_sentence": "First, Gissela's truck can carry 4,000 pounds of gravel.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 7, "orig_sentence": "So, if Gissela's truck is 4,000 pounds, then Gordy's truck must be 4,000 plus 800.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 9, "orig_sentence": "Gordy's truck capacity = Gissela's truck capacity + 800 pounds  \nGordy's truck capacity = 4,000 + 800  \nGordy's truck capacity = 4,800 pounds", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 12, "orig_sentence": "Now, the next piece of information is about the combined capacity of all three trucks when they work together.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 15, "orig_sentence": "Since we already know Gissela's and Gordy's capacities, maybe we can figure out Gary's capacity by subtracting the known amounts.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 17, "orig_sentence": "So, the total capacity when all three are working together is Gissela's truck + Gordy's truck + Gary's truck.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Gissela's capacity + Gordy's capacity + Gary's capacity = 11,600 pounds  \n4,000 + 4,800 + G = 11,600", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 22, "orig_sentence": "That should be 8,800.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 25, "orig_sentence": "To find G, we need to subtract 8,800 from both sides of the equation.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 28, "orig_sentence": "Let me just verify that to make sure I didn't make a mistake.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Yep, that checks out.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 32, "orig_sentence": "It says Gissela's truck can carry 4,000 pounds.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 35, "orig_sentence": "So, subtracting Gissela and Gordy's capacities gives us 11,600 - 8,800 = 2,800.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/702", "trace_idx": 0, "sent_index": 37, "orig_sentence": "That seems correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out this problem step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 2, "orig_sentence": "One is at 33 degrees, and the other has an unknown temperature, which we need to find.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 4, "orig_sentence": "After that, he can drink the water, which means the temperature of the water he has in his bottle is at least 40 degrees.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 6, "orig_sentence": "First, I should probably note down what we know:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 9, "orig_sentence": "3. He pours 1 ounce from Mug B into his bottle.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 11, "orig_sentence": "So, the total water in his bottle is 4 + 1 = 5 ounces.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 13, "orig_sentence": "Since he poured more from the 33-degree mug, the resulting temperature will be closer to 33 than to T.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So, we can set up an equation for the weighted average.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 18, "orig_sentence": "(4 * 33 + 1 * T) / (4 + 1) \u2265 40", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 20, "orig_sentence": "First, compute 4 * 33: 4*33 = 132", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 23, "orig_sentence": "To solve for T, multiply both sides by 5:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 25, "orig_sentence": "Subtract 132 from both sides:", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 27, "orig_sentence": "So, the second mug must be at least 68 degrees.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 30, "orig_sentence": "If T is 68, then the total temperature is (132 + 68)/5 = 200/5 = 40.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 32, "orig_sentence": "Since Donny can drink it, 40 is acceptable.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1137", "trace_idx": 0, "sent_index": 34, "orig_sentence": "So, he couldn't drink it.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out how much time Charisma has spent on meditation and yoga over 4 weeks.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 6, "orig_sentence": "So, each day, she meditates twice.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 13, "orig_sentence": "So, she does yoga 1 hour each session, and each session is 5 days apart.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 19, "orig_sentence": "2. Calculate the weekly meditation time.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 25, "orig_sentence": "So, each day, 30 minutes of meditation.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 31, "orig_sentence": "Since each week has 7 days, 30 * 7 = 210 minutes/week, so 210 * 4 = 840 minutes total.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 37, "orig_sentence": "Alternatively, 30 minutes per day * 4 weeks = 30 * 4 = 120 minutes.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 43, "orig_sentence": "So, over 4 weeks, which is 28 days, 30 * 28 = 840 minutes.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 49, "orig_sentence": "But wait, 840 minutes is equal to how many hours?", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 55, "orig_sentence": "Meditation: 15 minutes twice a day is 30 minutes per day.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 61, "orig_sentence": "5 * 4 = 20 hours.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 67, "orig_sentence": "Alternatively, 30 minutes per day, 4 weeks: 30 * 28 = 840 minutes.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 73, "orig_sentence": "So, both are separate activities, so they should be added together.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 79, "orig_sentence": "So, same result.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 85, "orig_sentence": "So, 30 * 4 weeks.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 0, "sent_index": 91, "orig_sentence": "Alternatively, if I think in terms of days: 15 minutes meditation each day is 30 minutes per day.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so Charisma spends 15 minutes meditating each morning and again before she goes to sleep.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 3, "orig_sentence": "Hmm, okay, so I need to figure out how much time she spends on meditation and yoga over 4 weeks.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 6, "orig_sentence": "Once in the morning and once before bed.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 9, "orig_sentence": "Let me write that down:", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 12, "orig_sentence": "Now, she does this every day.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 15, "orig_sentence": "Let me calculate the total meditation time.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 18, "orig_sentence": "Hmm, 30 times 20 is 600.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 21, "orig_sentence": "Let me double-check.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 24, "orig_sentence": "30*20 is indeed 600 minutes.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 27, "orig_sentence": "So, 600 divided by 60 is 10.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 30, "orig_sentence": "She practices yoga for 1 hour each day, but only on 5 days a week.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 33, "orig_sentence": "Wait, is it 1 hour each day for 5 days?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 36, "orig_sentence": "So, 20 hours on yoga.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 39, "orig_sentence": "Yes, that seems right.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 42, "orig_sentence": "So, 30 hours in total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1288", "trace_idx": 1, "sent_index": 45, "orig_sentence": "Over 20 days, that's 0.5*20=10 hours.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let's try to figure out how many trees Tom has after 10 years.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Hmm, that seems a bit complicated, but let me break it down step by step.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Hmm, that seems to be the case.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So, over 10 years, he'll have 50 + 8*10 trees.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Wait, but hold on, is that the correct way to calculate the number of trees after 10 years?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 28, "orig_sentence": "So, the 30% is applied to the total number of trees at the end of 10 years, which is 130, so 30% die, so 91 trees remain.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 33, "orig_sentence": "So, after 10 years, total trees are 50 + 8*10 = 130.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 39, "orig_sentence": "So, each year, he plants 10, then chops down 2, so net gain is 8.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 45, "orig_sentence": "Maybe the 30% death is calculated each year?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 50, "orig_sentence": "Therefore, 50 + 8*10 = 130, 30% of 130 is 39, so 130 - 39 = 91.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 56, "orig_sentence": "So, it's net gain of 8 trees per year.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 61, "orig_sentence": "But the problem says \"after 10 years 30% of the trees die.\"", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 67, "orig_sentence": "But to make sure, let me try a different approach.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 73, "orig_sentence": "Year 3: 66 +10 -2 = 74.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 78, "orig_sentence": "Wait, 90 +10 is 100, minus 2 is 98.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/192", "trace_idx": 0, "sent_index": 84, "orig_sentence": "So, after 10 years, he has 130 trees.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so Tom is planting trees and chopping them down over the years.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 4, "orig_sentence": "Every year, he plants 10 more trees, but he also chops down 2 trees.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 8, "orig_sentence": "So, each year, the tree population increases by 8.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 12, "orig_sentence": "Let me structure this.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 16, "orig_sentence": "Year 1:\n- Plant 10: 50 + 10 = 60\n- Chop 2: 60 - 2 = 58\n- Total trees after Year 1: 58", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 20, "orig_sentence": "Year 5:\n- Plant 10: 82 + 10 = 92\n- Chop 2: 92 - 2 = 90\n- Total trees after Year 5: 90", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 25, "orig_sentence": "Year 10:\n- Plant 10: 122 + 10 = 132\n- Chop 2: 132 - 2 = 130\n- Total trees after Year 10: 130", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 29, "orig_sentence": "Calculating 30% of 130: 0.3 * 130 = 39", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 33, "orig_sentence": "It's easy to miscount or add incorrectly.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 37, "orig_sentence": "So, after 10 years, before the 30% death rate, it's 130.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 41, "orig_sentence": "That matches my previous calculation.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 46, "orig_sentence": "Wait, just to make sure, let's check another way.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 50, "orig_sentence": "After 10 years: 50 + 8*10 = 50 +80 = 130.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 54, "orig_sentence": "Total trees after chopping: 50 - 2*10 = 50 -20 = 30.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 58, "orig_sentence": "Either way, same result.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/192", "trace_idx": 1, "sent_index": 62, "orig_sentence": "So, T_n = T_0 +8n.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Juan and his brother Carlos are selling lemonade.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 3, "orig_sentence": "First, let's understand the costs involved.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 6, "orig_sentence": "That makes sense.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 9, "orig_sentence": "So, let's calculate how much they make from selling one gallon.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 12, "orig_sentence": "So, they make $10 per gallon in revenue.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 15, "orig_sentence": "So, each gallon gives them a $5 profit.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 18, "orig_sentence": "Let me calculate that.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 21, "orig_sentence": "Now, since each gallon requires $5 in costs (lemons and sugar), the total cost for 5 gallons would be 5 gallons * $5 per gallon = $25.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 24, "orig_sentence": "So, we need to figure out how much of that $25 was spent on lemons.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 27, "orig_sentence": "Wait, let me just verify my calculations to make sure I didn't make any mistakes.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 31, "orig_sentence": "3. Revenue per gallon: 20 * $0.50 = $10.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 36, "orig_sentence": "So, number of gallons sold: $25 / $5 = 5 gallons.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 42, "orig_sentence": "Hmm, seems consistent.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 45, "orig_sentence": "Let me denote the number of gallons as 'g'.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 48, "orig_sentence": "Then, profit is revenue minus cost, which is 10g - 5g = 5g.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/175", "trace_idx": 0, "sent_index": 51, "orig_sentence": "So, they sold 5 gallons.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Alright, let's try to figure out how much Juan and his brother Carlos spent on lemons.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 3, "orig_sentence": "First, I need to understand the costs and revenues involved.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 7, "orig_sentence": "Now, they sell each glass for $0.50, and they get 20 glasses per gallon.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 10, "orig_sentence": "Let me calculate that: 20 * $0.50 = $10.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 14, "orig_sentence": "Okay, that seems straightforward.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 17, "orig_sentence": "Let me think.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 21, "orig_sentence": "But wait, the question is asking how much they spent on lemons.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 24, "orig_sentence": "Hmm, that seems like a lot, but let me double-check.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 28, "orig_sentence": "3. Profit per gallon: $10 - $5 = $5 per gallon.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 31, "orig_sentence": "5. Total cost for lemons: 5 gallons * $5 per gallon = $25.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 35, "orig_sentence": "Alternatively, maybe I can set up an equation.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 38, "orig_sentence": "Then, the total cost would be 5x dollars (since each gallon costs $5).", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 42, "orig_sentence": "Solving for x gives x = 5.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 45, "orig_sentence": "Yep, that seems consistent.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 49, "orig_sentence": "Let me check each step once more.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/175", "trace_idx": 1, "sent_index": 54, "orig_sentence": "3. Profit per gallon: $10 - $5 = $5.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let's see.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 2, "orig_sentence": "There are three people involved: Sofie, Anne, and Fawn.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Hmm, so if I let Anne's number of books be a variable, maybe I can express Sofie's books in terms of that.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 8, "orig_sentence": "Let me try to write this out step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Okay, that makes sense.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 13, "orig_sentence": "So Sofie would have (F - 12) + 25, right?", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So Sofie has F + 13 books.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 19, "orig_sentence": "So, Fawn's books plus Anne's books plus Sofie's books equals 85.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Now, let me simplify this equation.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Let's see, F + F + F is 3F.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 27, "orig_sentence": "3F + 1 = 85", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 30, "orig_sentence": "3F = 84", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 33, "orig_sentence": "So, Fawn has 28 books.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 35, "orig_sentence": "If Fawn has 28, then Anne has 28 - 12, which is 16.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 38, "orig_sentence": "Let's see, 28 + 16 is 44, and 44 + 41 is 85.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/866", "trace_idx": 0, "sent_index": 41, "orig_sentence": "Fawn has 28 books.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Miguel uses 2 pads of paper each week for his drawing.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 2, "orig_sentence": "I need to figure out how many sheets he uses every month.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 4, "orig_sentence": "First, I should figure out how many weeks are in a month.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 6, "orig_sentence": "I remember that a month is about 4.33 weeks, which is roughly 4 weeks and 3 days.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 8, "orig_sentence": "Wait, but that might not be accurate because some months have 31 days and some have 30.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 10, "orig_sentence": "So, if Miguel uses 2 pads a week, and there are 30 sheets per pad, then each week he uses 2 times 30 sheets.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 12, "orig_sentence": "So, he uses 60 sheets each week.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 14, "orig_sentence": "If I take 4 weeks, then 60 times 4 is 240.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 16, "orig_sentence": "Wait, let me double-check that.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 18, "orig_sentence": "For example, April has 30 days and is 4 weeks and 2 days.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 20, "orig_sentence": "But since the problem is giving the usage per week, maybe it's better to just go with 4 weeks.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Since there are 30 sheets per pad, and he uses 2 pads each week, that's 60 sheets per week.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 24, "orig_sentence": "But just to be thorough, let me see if the problem gives any specific information about the number of weeks in a month.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 26, "orig_sentence": "I think 4 weeks is a standard way to approximate, so I think 240 is the right answer.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 28, "orig_sentence": "Maybe I should stick with the weeks.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/120", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Yeah, that seems correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem here about Rob, Royce, and Pedro being contractors putting on a new roof.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 2, "orig_sentence": "The total number of cases needed is 250.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Hmm, let me break this down step by step.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 7, "orig_sentence": "Let's say:", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 10, "orig_sentence": "- Let \\( R_3 \\) be the number of cases for the third house.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 12, "orig_sentence": "So, mathematically, that would be:", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 15, "orig_sentence": "That makes sense because if the first house needs half, the second must need double.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 17, "orig_sentence": "So that's:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Now, the total number of cases needed is 250.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 22, "orig_sentence": "\\( R_1 + R_2 + R_3 = 250 \\)", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 25, "orig_sentence": "Let me combine like terms:", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 28, "orig_sentence": "\\( 5 R_1 = 250 \\)", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 31, "orig_sentence": "So, the first house needs 50 cases.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 33, "orig_sentence": "- \\( R_2 = 2 R_1 = 2 \\times 50 = 100 \\)\n- \\( R_3 = 2 R_1 = 2 \\times 50 = 100 \\)", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 36, "orig_sentence": "If the first house needs 50, the second needs 100, and the third needs 100, then adding them up: 50 + 100 + 100 = 250, which matches the total given.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/763", "trace_idx": 0, "sent_index": 38, "orig_sentence": "Just to make sure I didn't make a mistake in setting up the equations:", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Alright, let's see.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 4, "orig_sentence": "First, I need to calculate the total amount the mother spent.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 9, "orig_sentence": "Total spent = cocoa + Laundry + Pasta\nTotal spent = $4.20 + $9.45 + $1.35", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 13, "orig_sentence": "Let's add $4.20 and $9.45 first.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 18, "orig_sentence": "So, adding those together, $13 + $0.65 is $13.65.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Let me add the dollars first: $13 + $1 is $14.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 27, "orig_sentence": "Let me double-check my addition to make sure I didn't make a mistake.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 31, "orig_sentence": "Then adding $1.35 to $13.65:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 36, "orig_sentence": "$20.00 - $15.00 = $5.00", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 41, "orig_sentence": "$4.20\n$9.45\n$1.35\n--------\nLet me align them:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 45, "orig_sentence": "Now, the dollars: 4 + 9 + 1 = 14.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 50, "orig_sentence": "Hmm, seems straightforward.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 54, "orig_sentence": "Let's do this in another way.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 59, "orig_sentence": "So, 14 + 1 is 15.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 63, "orig_sentence": "Alternatively, maybe she paid with a different combination of bills or coins?", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/272", "trace_idx": 0, "sent_index": 68, "orig_sentence": "It just says she pays $20.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so I need to figure out how much change the cashier gives back after the mother buys some items.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 6, "orig_sentence": "Hmm, let me write that down:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 12, "orig_sentence": "```\n  4.20\n+ 9.45\n-------\n```", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 18, "orig_sentence": "4.20 + 9.45 = $13.65", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 24, "orig_sentence": "Then, the dollars: 13 + 1 is 14.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 30, "orig_sentence": "So, total is $14 + $1 = $15.00.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 36, "orig_sentence": "But let me double-check my addition to make sure I didn't make a mistake.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 42, "orig_sentence": "Then, adding pasta: 13.65 + 1.35.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 49, "orig_sentence": "Let me try adding them all together:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 56, "orig_sentence": "She paid $20.00, so $20 - $15 = $5.00.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 62, "orig_sentence": "Adding the cents: 0 + 5 + 5 = 10.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 68, "orig_sentence": "Wait, no, let me write it properly.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 74, "orig_sentence": "Next, the tenths place: 2 + 4 + 3 = 9, plus the carried over 1 is 10.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 80, "orig_sentence": "Wait, that's correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 86, "orig_sentence": "Alternatively, $20.00 minus $10.00 is $10.00, and then minus another $5.00 is $5.00.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/272", "trace_idx": 1, "sent_index": 92, "orig_sentence": "Laundry: $9.45", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Steve has this birthday console and 5 games saved up.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 2, "orig_sentence": "First, he saves enough to buy 1 game per month for a year.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Plus, he already has 5 games from his birthday, right?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 6, "orig_sentence": "Then, the following year, he starts buying 2 games a month.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 8, "orig_sentence": "But wait, does he buy these 2 games a month after the first year?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 10, "orig_sentence": "So, adding that to his current total, he would have 17 + 24 = 41 games after two years.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 12, "orig_sentence": "That's 4 times 12, which is 48 games.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 14, "orig_sentence": "But hold on, the problem also mentions he gets 5 games for Christmas every year.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 16, "orig_sentence": "Let's see, each year he gets 5 games, so over three years, that's 5 times 3, which is 15 games.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 18, "orig_sentence": "Wait, let me double-check that.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Second year: 24 games + 17 = 41.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Then, adding 5 games each year for three years: 5*3=15, so 89 + 15=104.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 24, "orig_sentence": "So, Steve would have 104 games after three years.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 26, "orig_sentence": "First year: 12 games (1 per month) + 5 = 17.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 28, "orig_sentence": "Third year: 48 games (4 per month) + 41 = 89.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Total: 89 + 15 = 104.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so Steve loves playing video games and his parents gave him a console and 5 games for his birthday.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 4, "orig_sentence": "Let me break down the problem step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 9, "orig_sentence": "Then, the following year, he buys 2 games a month.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 14, "orig_sentence": "Hmm, let me make sure I understand this correctly.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 19, "orig_sentence": "Year 1:\n- Initial games: 5\n- Purchases: 1 game/month * 12 months = 12 games\n- Christmas games: 5 games\n- Total after Year 1: 5 + 12 + 5 = 22 games", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 24, "orig_sentence": "So, he buys 12 games in the first year, then gets 5 games as Christmas, and then continues to buy 24 games in the second year, gets 5 games as Christmas, and in the third year, buys 48 games and gets 5 more as Christmas.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 28, "orig_sentence": "Year 1:\n- Initial: 5\n- Purchases: 12\n- Christmas: 5\nTotal: 5 + 12 + 5 = 22", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 33, "orig_sentence": "He starts with 5 games.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 38, "orig_sentence": "In the second year, he buys 2 games a month.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 43, "orig_sentence": "51 + 48 = 99 games.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 48, "orig_sentence": "Each year, Steve has:", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 52, "orig_sentence": "So, each year, the total games would be:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 57, "orig_sentence": "So, the initial 5 is just a one-time amount, right?", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 62, "orig_sentence": "So, total games would be initial 5 + 84 + 15 = 104.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 67, "orig_sentence": "So, yes, 104 is the total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 1, "sent_index": 72, "orig_sentence": "Third year, buys 48, gets 5, so 104.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out how many video games Steve has after 3 years.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 5, "orig_sentence": "Then, in the following year, he buys 2 games a month.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 10, "orig_sentence": "2. Next year: 2 games/month.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 16, "orig_sentence": "First, the first year after the birthday gift.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 21, "orig_sentence": "So, that would be:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 27, "orig_sentence": "12 games (first year) + 24 games (second year) + 48 games (third year) = 84 games.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 33, "orig_sentence": "84 games (from buying) + 15 games (from Christmas) = 99 games.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 38, "orig_sentence": "So, each year, regardless of how many games he buys, he gets 5 games as a gift.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 44, "orig_sentence": "Is the initial birthday gift part of the first year or the second year?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 49, "orig_sentence": "So, the first year, he has 5 games from the birthday, and then buys 1 game/month for 12 months.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 54, "orig_sentence": "Alternatively, maybe I should calculate how many games he gets each year and then add them all together.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 60, "orig_sentence": "Third year: birthday + 48 games.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 65, "orig_sentence": "So, seems like 99 games is the correct total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 70, "orig_sentence": "- Birthday: 5 games.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 76, "orig_sentence": "Total after Year 2: 5 + 24 = 29.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/601", "trace_idx": 2, "sent_index": 81, "orig_sentence": "Total games over 3 years: 17 + 29 + 53 = 99.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem where Kylie and Robert are collecting shells at the beach.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 1, "orig_sentence": "I need to figure out how many shells Kylie collects on Tuesday.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 3, "orig_sentence": "First, on Monday, it says that Kylie collects 5 more shells than Robert, who collects 20 shells.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Then, Kylie has 5 more than that.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 7, "orig_sentence": "Let me write that down:", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 9, "orig_sentence": "Okay, so on Monday, Kylie collected 25 shells.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Now, on Tuesday, it says that Kylie collects 2 times more shells than she did on Monday.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 13, "orig_sentence": "\"2 times more\" can be a bit confusing.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 15, "orig_sentence": "So, if she collected 25 on Monday, then on Tuesday she would collect twice that amount.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 17, "orig_sentence": "Kylie on Tuesday: 2 times her Monday collection  \nSo, that's 2 * 25", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 19, "orig_sentence": "So, does that mean she collected 50 shells on Tuesday?", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 20, "orig_sentence": "That seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Sometimes when people say \"2 times more,\" they might mean 200% more, which is indeed double.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 24, "orig_sentence": "So, yes, 50 shells on Tuesday.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 26, "orig_sentence": "If she had 25 on Monday, and then on Tuesday she collects 2 times more, so that's like adding another 25?", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/231", "trace_idx": 0, "sent_index": 28, "orig_sentence": "So, yeah, both interpretations lead to 50.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so I have this problem here: Bahati, Azibo, and Dinar each contributed to their team's 45 points.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Let me call the number of points Bahati scored as B, Azibo's points as A, and Dinar's points as D.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 10, "orig_sentence": "So, that translates to B = A + 20.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 15, "orig_sentence": "So, now I have three equations:", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 20, "orig_sentence": "From equation 2: A = B - 20", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 25, "orig_sentence": "Let me simplify that step by step.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 30, "orig_sentence": "B + B + B = 3B", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 35, "orig_sentence": "Add 30 to both sides:", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 40, "orig_sentence": "Now, let's find out how many points Azibo scored.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 45, "orig_sentence": "Let me check that.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 50, "orig_sentence": "But let me double-check the problem statement to make sure I interpreted it correctly.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 55, "orig_sentence": "Hmm, so it all checks out.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 60, "orig_sentence": "Maybe I made a mistake in setting up the equations.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 65, "orig_sentence": "Another thought: Maybe I should consider if the problem is saying that the total points are 45, so each person contributed, meaning that the sum is 45.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 70, "orig_sentence": "Another way to check is to see if all the conditions are satisfied.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/950", "trace_idx": 0, "sent_index": 75, "orig_sentence": "2. B is 20 more than A: 25 - 5 = 20.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Alright, let's tackle this problem step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 6, "orig_sentence": "Hmm, okay.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 13, "orig_sentence": "- Let A be Azibo's points.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 20, "orig_sentence": "Now, the total points are 45, so adding them up:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 26, "orig_sentence": "There are three A's: A + A + A = 3A.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 33, "orig_sentence": "A = 15 / 3", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 40, "orig_sentence": "But wait, let me think again.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 46, "orig_sentence": "Maybe by using equations step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 54, "orig_sentence": "Which is the same as before.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 61, "orig_sentence": "Perfect, that adds up to the total.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 67, "orig_sentence": "No, that seems to be what it's saying.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 74, "orig_sentence": "Wait, but 5 seems low.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 81, "orig_sentence": "Wait, maybe I misinterpreted.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 87, "orig_sentence": "So, unless there's another way to interpret the problem, which I don't see, I think 5 is correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 94, "orig_sentence": "Bahati: x + 10", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/950", "trace_idx": 1, "sent_index": 102, "orig_sentence": "So, that also gives 5 points for Azibo.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Tim is planning to light off some fireworks for Fourth of July.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 2, "orig_sentence": "Hmm, let's break it down step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Then he buys another pack that's twice as much.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 6, "orig_sentence": "Let me write that down.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 8, "orig_sentence": "So, adding those together, the total cost before any discount would be $400 + $800.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 10, "orig_sentence": "400 plus 800 is 1200.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 12, "orig_sentence": "But he gets a 20% discount on the total.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 14, "orig_sentence": "20% discount means he pays 80% of the original price.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 16, "orig_sentence": "To find 80% of $1200, I can multiply 1200 by 0.80.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 18, "orig_sentence": "1200 \u00d7 0.80 = 960.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Then, he buys an additional finale firework that costs $150.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Let me add $960 and $150 together.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Wait, so the total amount he spent is $1110.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 26, "orig_sentence": "First, the two packs: $400 and $800, that's $1200.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 28, "orig_sentence": "1200 minus 240 is 960.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/411", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Okay, that seems correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, let's see.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 2, "orig_sentence": "He buys a package of fireworks worth $400 and another package that's twice as much.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 5, "orig_sentence": "2 times 400 is 800.", "category_index": 3, "category": "Fact Retrieval", "raw": "3"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 7, "orig_sentence": "Now, he also buys a finale firework that costs $150.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 10, "orig_sentence": "Hmm, I need to figure out the total cost before the discount and then apply the 20% discount.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 12, "orig_sentence": "First, the cost of the first package is $400.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 15, "orig_sentence": "Then, the finale firework is $150.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 17, "orig_sentence": "Let me add that up: 1200 + 150 is 1350.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 20, "orig_sentence": "To find out how much the discount is, I need to calculate 20% of 1350.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 23, "orig_sentence": "Let me compute that: 0.2 times 1000 is 200, and 0.2 times 350 is 70.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 25, "orig_sentence": "So, the discount is $270.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 28, "orig_sentence": "Let me subtract that: 1350 minus 200 is 1150, and then minus another 70 is 1080.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 30, "orig_sentence": "Wait, let me double-check my calculations to make sure I didn't make any mistakes.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 33, "orig_sentence": "So, that part seems correct.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 35, "orig_sentence": "Okay, that seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/411", "trace_idx": 1, "sent_index": 38, "orig_sentence": "Yep, that checks out.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Alright, let's try to figure out this problem step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 1, "orig_sentence": "So, Boris has 100 apples, right?", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 3, "orig_sentence": "Hmm, okay, so first I need to find out how many apples Beck has initially.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 5, "orig_sentence": "Let me calculate that: 100 minus 23 is 77.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 7, "orig_sentence": "Got that down.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 9, "orig_sentence": "I need to figure out how many apples each of them has after this exchange.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 11, "orig_sentence": "Okay, that makes sense.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 13, "orig_sentence": "So, Beck now has 77 plus 10.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 15, "orig_sentence": "So, after the exchange, Beck has 87 apples and Boris has 90 apples.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 16, "orig_sentence": "Now, the question is asking how many fewer apples does Beck have than Boris now.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 18, "orig_sentence": "That would be Boris's apples minus Beck's apples.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Let me subtract: 90 minus 87.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 22, "orig_sentence": "So, 90 minus 87 is 3.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Wait, let me just double-check my calculations to make sure I didn't make a mistake.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 26, "orig_sentence": "Beck starts with 77, receives 10, so he's now at 87.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/736", "trace_idx": 0, "sent_index": 28, "orig_sentence": "Yeah, that seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, let me try to figure out how many cookies Randy has now.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 2, "orig_sentence": "Then, he did a few things with them.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 4, "orig_sentence": "First, he ate 3 cookies for his early snack.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 6, "orig_sentence": "So, I need to subtract those from his original counts.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 8, "orig_sentence": "After eating 1 of each:\n- Oatmeal: 9 - 1 = 8\n- Chocolate chip: 4 - 1 = 3\n- Sugar: 5 - 1 = 4", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 10, "orig_sentence": "Next, he ate 2 oatmeal cookies for lunch.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 12, "orig_sentence": "Oatmeal: 8 - 2 = 6\nChocolate chip: 3 (no change)\nSugar: 4 (no change)", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 14, "orig_sentence": "So, he subtracts 2 sugar cookies.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So, after giving away 2 sugar cookies, he has 6 oatmeal, 3 chocolate chip, and 2 sugar cookies left.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 18, "orig_sentence": "So, he adds 4 oatmeal, 4 chocolate chip, and 4 sugar cookies.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 20, "orig_sentence": "Oatmeal: 6 + 4 = 10\nChocolate chip: 3 + 4 = 7\nSugar: 2 + 4 = 6", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 22, "orig_sentence": "Now, to find the total number of cookies, we add them all together:", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 24, "orig_sentence": "Wait, let me double-check my calculations to make sure I didn't make a mistake.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 26, "orig_sentence": "After snack: 8, 3, 4.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 28, "orig_sentence": "After giving 2 sugar: 6, 3, 2.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/1301", "trace_idx": 0, "sent_index": 30, "orig_sentence": "Total: 10 + 7 is 17, plus 6 is 23.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Okay, so Bill is buying a new truck, and he has several extra features he wants.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Now, he's going to add several features, each with their own costs.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 8, "orig_sentence": "That seems straightforward.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 12, "orig_sentence": "So, the king cab upgrade, which is an extra cost, is $7,500.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 16, "orig_sentence": "So, the base price is $30,000, and the king cab upgrade is an extra $7,500.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 20, "orig_sentence": "So, moving on:", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 25, "orig_sentence": "So, the cost of the leather seats is $2,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 29, "orig_sentence": "5. Upgraded exterior light package: $1,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 33, "orig_sentence": "Let me add these up step by step.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 37, "orig_sentence": "Finally, add the exterior light package: 12,000 + 1,500 = $13,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 41, "orig_sentence": "Wait, let me make sure I didn't make a mistake in the calculations.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 47, "orig_sentence": "Exterior light package: $1,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 52, "orig_sentence": "10,000 + 2,000 is 12,000.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 56, "orig_sentence": "30,000 + 10,000 is 40,000.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 60, "orig_sentence": "- King cab: extra $7,500.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 0, "sent_index": 64, "orig_sentence": "- Exterior light: extra $1,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 0, "orig_sentence": "Okay, so Bill is buying a new truck, and he wants to figure out the total cost of his new vehicle.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 5, "orig_sentence": "Let's list them out:", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 10, "orig_sentence": "That one is clear.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 15, "orig_sentence": "So, the leather seats cost $2,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 22, "orig_sentence": "So, the running boards are $2,000.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 28, "orig_sentence": "Now, I need to add all these up along with the base price.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 33, "orig_sentence": "Let me add these step by step to avoid mistakes.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 38, "orig_sentence": "Then, add the running boards:", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 44, "orig_sentence": "Starting from the beginning:", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 49, "orig_sentence": "That's given, so that's straightforward.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 54, "orig_sentence": "If leather seats are $2,500, subtracting $500 gives $2,000.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 60, "orig_sentence": "37,500 + 2,500 (leather) = 40,000.", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 66, "orig_sentence": "The king cab upgrade is an extra, so that's separate.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 71, "orig_sentence": "Wait, hold on, hold on.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 76, "orig_sentence": "So, that seems consistent.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/640", "trace_idx": 1, "sent_index": 81, "orig_sentence": "30,000 + 7,500 = 37,500.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 0, "orig_sentence": "Alright, let's tackle this problem step by step.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 2, "orig_sentence": "I need to figure out how many she'll have left after giving them out.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 4, "orig_sentence": "Mary received 18 new potted plants from her favorite nursery.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 6, "orig_sentence": "Okay, so she has 40 ledges, each with 2 potted plants.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 8, "orig_sentence": "Let me write that down: 40 ledges * 2 plants per ledge = 80 potted plants.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 10, "orig_sentence": "Then, she received 18 more potted plants.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 13, "orig_sentence": "Now, she's decided to give 1 potted plant from each ledge to her friends and family tomorrow.", "category_index": 2, "category": "Plan Generation", "raw": "2"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 15, "orig_sentence": "So, how many potted plants are she giving away?", "category_index": 6, "category": "Result Consolidation", "raw": "6"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 17, "orig_sentence": "So, she's giving away 40 plants.", "category_index": 7, "category": "Self Checking", "raw": "7"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 19, "orig_sentence": "So, to find out how many she'll have left, I subtract the number she gives away from the total she has: 98 - 40.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 21, "orig_sentence": "Wait, let me double-check my calculations to make sure I didn't make a mistake.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 23, "orig_sentence": "Then she's giving away 1 from each of the 40 ledges, which is 40 plants.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 25, "orig_sentence": "Hmm, that seems right.", "category_index": 8, "category": "Final Answer Emission", "raw": "8"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 27, "orig_sentence": "She has 40 ledges, each with 2 plants.", "category_index": 1, "category": "Problem Setup", "raw": "1"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 29, "orig_sentence": "Then, she gets 18 more, so 80 + 18 = 98.", "category_index": 4, "category": "Active Computation", "raw": "4"}
+{"uid": "gsm8k/99", "trace_idx": 0, "sent_index": 31, "orig_sentence": "So, 98 - 40 = 58.", "category_index": 5, "category": "Uncertainty Management", "raw": "5"}

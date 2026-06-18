@@ -1,0 +1,24 @@
+[env] 167 measurable sentences; ablating 16 (8 lowest + 8 highest importance) at L4
+
+ grp importance ablation_KL  sentence
+ low      0.000       0.000  So, to recap:
+ low      0.000       0.000  But wait, just to make sure, let me think abou
+ low      0.000       0.000  Wait, hold on, hold on.
+ low      0.000       0.001  Okay, let's see.
+ low      0.000       0.000  Maybe I made a mistake in setting up the equat
+ low      0.000       0.000  So, that's straightforward.
+ low      0.000       0.001  Which is the same as before.
+ low      0.000       0.000  So, the cost of the leather seats is $2,500.
+high      0.285       0.001  Alright, let's tackle this problem step by ste
+high      0.286       0.000  Wait, I'm getting confused.
+high      0.384       0.001  But wait, the question is asking how much they
+high      0.400       0.006  Now, to find the total number of cookies, we a
+high      0.408       0.000  Okay, let's see.
+high      0.415       0.000  So, Carrie spent a total of $155 on lunch.
+high      0.593       0.002  Now, she does this every day.
+high      0.628       0.003  Okay, so I have this problem where Kylie and R
+
+mean ablation-KL:  high-importance = 0.002   low-importance = 0.000   (ratio 6.0x)
+Spearman(importance, ablation-KL) = 0.68  (p=0.004, n=16)
+
+[7] PASS  (white-box ablation effect tracks black-box importance directionally)
